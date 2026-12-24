@@ -1,0 +1,148 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global safety net: deny all by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Shared hardened primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidLearnerProfile(data, userId) {
+      return data.keys().hasAll([
+          'userId', 'targetConceptId', 'sessionsCount', 'masteredCount', 'openGapsCount', 'attemptsCount', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'userId', 'displayName', 'educationLevel', 'targetConceptId',
+          'sessionsCount', 'masteredCount', 'openGapsCount', 'attemptsCount', 'createdAt', 'updatedAt'
+        ])
+        && data.userId == userId
+        && data.userId == request.auth.uid
+        && (!('displayName' in data) || (data.displayName is string && data.displayName.size() <= 80))
+        && (!('educationLevel' in data) || (data.educationLevel in ['', 'high_school', 'diploma', 'undergraduate', 'self_learner']))
+        && data.targetConceptId is int && data.targetConceptId >= 1 && data.targetConceptId <= 30
+        && data.sessionsCount is int && data.sessionsCount >= 0 && data.sessionsCount <= 100000
+        && data.masteredCount is int && data.masteredCount >= 0 && data.masteredCount <= 30
+        && data.openGapsCount is int && data.openGapsCount >= 0 && data.openGapsCount <= 1000
+        && data.attemptsCount is int && data.attemptsCount >= 0 && data.attemptsCount <= 1000000
+        && data.updatedAt == request.time
+        && (!('createdAt' in data) || data.createdAt is timestamp);
+    }
+
+    function isValidPreferences(data, userId) {
+      return data.keys().hasAll([
+          'userId', 'language', 'explanationDifficulty', 'learningStyle', 'theme',
+          'onboardingCompleted', 'readAloud', 'speechRate', 'highContrast', 'fontScale',
+          'reducedMotion', 'lowBandwidth', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'userId', 'language', 'explanationDifficulty', 'learningStyle', 'theme',
+          'onboardingCompleted', 'readAloud', 'speechRate', 'highContrast', 'fontScale',
+          'reducedMotion', 'lowBandwidth', 'updatedAt'
+        ])
+        && data.userId == userId
+        && data.userId == request.auth.uid
+        && data.language in ['en', 'ta']
+        && data.explanationDifficulty in ['simple', 'standard', 'detailed']
+        && data.learningStyle in ['visual', 'step_by_step', 'audio', 'mixed']
+        && data.theme in ['light', 'dark']
+        && data.onboardingCompleted is bool
+        && data.readAloud is bool
+        && data.speechRate is number && data.speechRate >= 0.5 && data.speechRate <= 2.0
+        && data.highContrast is bool
+        && data.fontScale in ['normal', 'large', 'xlarge']
+        && data.reducedMotion is bool
+        && data.lowBandwidth is bool
+        && data.updatedAt == request.time;
+    }
+
+    function isValidConceptMastery(data, userId) {
+      return data.keys().hasAll(['userId', 'conceptId', 'status', 'independentReassessmentCorrect', 'updatedAt'])
+        && data.keys().hasOnly(['userId', 'conceptId', 'status', 'independentReassessmentCorrect', 'updatedAt'])
+        && data.userId == userId
+        && data.userId == request.auth.uid
+        && data.conceptId is int && data.conceptId >= 1 && data.conceptId <= 30
+        && data.status in ['unassessed', 'learning', 'gap', 'needs_revision', 'mastered', 'objective']
+        && data.independentReassessmentCorrect is int && data.independentReassessmentCorrect >= 0 && data.independentReassessmentCorrect <= 1000
+        && data.updatedAt == request.time;
+    }
+
+    function isValidDocumentMeta(data, userId) {
+      return data.keys().hasAll(['userId', 'title', 'fileType', 'pageCount', 'uploadedAt'])
+        && data.keys().hasOnly(['userId', 'title', 'fileType', 'pageCount', 'uploadedAt'])
+        && data.userId == userId
+        && data.userId == request.auth.uid
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 160
+        && data.fileType in ['pdf', 'image', 'text']
+        && data.pageCount is int && data.pageCount >= 1 && data.pageCount <= 500
+        && data.uploadedAt == request.time;
+    }
+
+    match /learnerProfiles/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isValidId(userId) && isOwner(userId) && isValidLearnerProfile(incoming(), userId) && incoming().createdAt == request.time;
+      allow update: if isValidId(userId) && isOwner(userId) && isValidLearnerProfile(incoming(), userId)
+        && incoming().userId == existing().userId
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'displayName', 'educationLevel', 'targetConceptId', 'sessionsCount',
+          'masteredCount', 'openGapsCount', 'attemptsCount', 'updatedAt', 'createdAt'
+        ]);
+      allow delete: if isValidId(userId) && isOwner(userId);
+    }
+
+    match /preferences/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isValidId(userId) && isOwner(userId) && isValidPreferences(incoming(), userId);
+      allow update: if isValidId(userId) && isOwner(userId) && isValidPreferences(incoming(), userId)
+        && incoming().userId == existing().userId
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'language', 'explanationDifficulty', 'learningStyle', 'theme',
+          'onboardingCompleted', 'readAloud', 'speechRate', 'highContrast',
+          'fontScale', 'reducedMotion', 'lowBandwidth', 'updatedAt'
+        ]);
+      allow delete: if isValidId(userId) && isOwner(userId);
+    }
+
+    match /conceptMastery/{userId}/items/{conceptId} {
+      allow get: if isValidId(userId) && isValidId(conceptId) && isOwner(userId);
+      allow list: if isOwner(userId) && resource.data.userId == request.auth.uid;
+      allow create: if isValidId(userId) && isValidId(conceptId) && isOwner(userId) && isValidConceptMastery(incoming(), userId);
+      allow update: if isValidId(userId) && isValidId(conceptId) && isOwner(userId) && isValidConceptMastery(incoming(), userId)
+        && incoming().userId == existing().userId
+        && incoming().conceptId == existing().conceptId
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'independentReassessmentCorrect', 'updatedAt']);
+      allow delete: if isValidId(userId) && isValidId(conceptId) && isOwner(userId);
+    }
+
+    match /documents/{userId}/items/{docId} {
+      allow get: if isValidId(userId) && isValidId(docId) && isOwner(userId);
+      allow list: if isOwner(userId) && resource.data.userId == request.auth.uid;
+      allow create: if isValidId(userId) && isValidId(docId) && isOwner(userId) && isValidDocumentMeta(incoming(), userId);
+      allow update: if isValidId(userId) && isValidId(docId) && isOwner(userId) && isValidDocumentMeta(incoming(), userId)
+        && incoming().userId == existing().userId
+        && incoming().diff(existing()).affectedKeys().hasOnly(['title', 'fileType', 'pageCount', 'uploadedAt']);
+      allow delete: if isValidId(userId) && isValidId(docId) && isOwner(userId);
+    }
+  }
+}

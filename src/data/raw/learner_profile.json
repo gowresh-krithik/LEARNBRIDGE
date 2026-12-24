@@ -1,0 +1,11 @@
+{
+  "language": "en",
+  "target": 17,
+  "history": [],
+  "mastery": {},
+  "accessibility": {
+    "readAloud": false,
+    "lowBandwidth": true
+  },
+  "version": 1
+}

@@ -1,0 +1,6 @@
+{
+  "name": "LearnBridge",
+  "description": "An inclusive, prerequisite-aware AI learning companion powered by a Diagnose–Bridge–Reassess knowledge graph cycle.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,452 @@
+[
+  {
+    "concept": 1,
+    "en": "Combine both amounts. Do not take their difference.",
+    "ta": "இரண்டு எண்களையும் கூட்டவும். கழிக்க வேண்டாம்.",
+    "example": {
+      "id": "E01-6",
+      "concept": 1,
+      "level": 1,
+      "en": "Find 6 + 4.",
+      "ta": "6 + 4 எவ்வளவு?",
+      "answer": 10,
+      "unit": "",
+      "solution": "6+4 = 10"
+    }
+  },
+  {
+    "concept": 2,
+    "en": "Start with the total and remove the known part. Do not add it again.",
+    "ta": "மொத்தத்திலிருந்து தெரிந்த பகுதியைக் கழிக்கவும். மீண்டும் கூட்ட வேண்டாம்.",
+    "example": {
+      "id": "E02-6",
+      "concept": 2,
+      "level": 1,
+      "en": "Find 10 − 4.",
+      "ta": "10 − 4 எவ்வளவு?",
+      "answer": 6,
+      "unit": "",
+      "solution": "10-4 = 6"
+    }
+  },
+  {
+    "concept": 3,
+    "en": "Add a to itself b times. Adding a and b once gives a different operation.",
+    "ta": "a என்ற எண்ணை b முறை கூட்டவும். a மற்றும் b ஆகியவற்றை ஒரு முறை கூட்டுவது பெருக்கல் ஆகாது.",
+    "example": {
+      "id": "E03-6",
+      "concept": 3,
+      "level": 1,
+      "en": "Find 6 × 4.",
+      "ta": "6 × 4 எவ்வளவு?",
+      "answer": 24,
+      "unit": "",
+      "solution": "6*4 = 24"
+    }
+  },
+  {
+    "concept": 4,
+    "en": "Count equal groups. Multiply the answer by the divisor to check the order.",
+    "ta": "சமமான குழுக்களின் எண்ணிக்கையைக் காணவும். விடையை வகுக்கும் எண்ணால் பெருக்கிச் சரிபார்க்கவும்.",
+    "example": {
+      "id": "E04-6",
+      "concept": 4,
+      "level": 1,
+      "en": "Find 24 ÷ 4.",
+      "ta": "24 ÷ 4 எவ்வளவு?",
+      "answer": 6,
+      "unit": "",
+      "solution": "24/4 = 6"
+    }
+  },
+  {
+    "concept": 5,
+    "en": "Divide both sides by the coefficient of x. Subtraction cannot undo multiplication.",
+    "ta": "x இன் குணகத்தால் இரு பக்கங்களையும் வகுக்கவும். கழித்தால் பெருக்கல் நீங்காது.",
+    "example": {
+      "id": "E05-6",
+      "concept": 5,
+      "level": 1,
+      "en": "If 4x = 24, find x.",
+      "ta": "4x = 24 எனில் x எவ்வளவு?",
+      "answer": 6,
+      "unit": "",
+      "solution": "24/4 = 6"
+    }
+  },
+  {
+    "concept": 6,
+    "en": "A milliamp is one thousandth of an amp. Divide by 1000 when converting to amps.",
+    "ta": "ஒரு மில்லி ஆம்பியர் என்பது ஒரு ஆம்பியரில் ஆயிரத்தில் ஒரு பங்கு. 1000 ஆல் வகுக்கவும்.",
+    "example": {
+      "id": "E06-6",
+      "concept": 6,
+      "level": 1,
+      "en": "Convert 600 mA to A.",
+      "ta": "600 mA ஐ A ஆக மாற்றவும்.",
+      "answer": 0.6,
+      "unit": "A",
+      "solution": "600/1000 = 0.6 A"
+    }
+  },
+  {
+    "concept": 7,
+    "en": "Each kiloohm contains 1000 ohms. Multiply by 1000 instead of dividing.",
+    "ta": "ஒரு கிலோ ஓம் என்பது 1000 ஓம். 1000 ஆல் பெருக்கவும்.",
+    "example": {
+      "id": "E07-6",
+      "concept": 7,
+      "level": 1,
+      "en": "Convert 4 kΩ to Ω.",
+      "ta": "4 kΩ ஐ Ω ஆக மாற்றவும்.",
+      "answer": 4000,
+      "unit": "Ω",
+      "solution": "4*1000 = 4000 Ω"
+    }
+  },
+  {
+    "concept": 8,
+    "en": "Multiply charge per pulse by the pulse count. Charge is measured in coulombs, current in amps.",
+    "ta": "ஒரு துடிப்பின் மின்னூட்டத்தைத் துடிப்புகளின் எண்ணிக்கையால் பெருக்கவும். மின்னூட்டத்தின் அலகு கூலூம்.",
+    "example": {
+      "id": "E08-6",
+      "concept": 8,
+      "level": 1,
+      "en": "Each pulse carries 6 C. How much charge passes in 4 identical pulses?",
+      "ta": "ஒரு துடிப்பில் 6 C மின்னூட்டம் செல்கிறது. 4 துடிப்புகளில் மொத்தம் எவ்வளவு?",
+      "answer": 24,
+      "unit": "C",
+      "solution": "6*4 = 24 C"
+    }
+  },
+  {
+    "concept": 9,
+    "en": "Current is charge per second. Divide charge by elapsed time, never the reverse.",
+    "ta": "மின்னோட்டம் என்பது ஒரு வினாடியில் செல்லும் மின்னூட்டம். மின்னூட்டத்தைக் காலத்தால் வகுக்கவும்.",
+    "example": {
+      "id": "E09-6",
+      "concept": 9,
+      "level": 1,
+      "en": "A wire carries 24 C in 4 s. Find average current.",
+      "ta": "4 வினாடிகளில் 24 C மின்னூட்டம் செல்கிறது. சராசரி மின்னோட்டம் என்ன?",
+      "answer": 6,
+      "unit": "A",
+      "solution": "24/4 = 6 A"
+    }
+  },
+  {
+    "concept": 10,
+    "en": "Voltage measures energy per coulomb. Divide energy by charge, not time.",
+    "ta": "ஒரு கூலூமுக்கான ஆற்றலே மின்னழுத்தம். ஆற்றலை மின்னூட்டத்தால் வகுக்கவும்.",
+    "example": {
+      "id": "E10-6",
+      "concept": 10,
+      "level": 1,
+      "en": "A source supplies 24 J to 6 C. Find its voltage.",
+      "ta": "6 C மின்னூட்டத்திற்கு 24 J ஆற்றல் கிடைக்கிறது. மின்னழுத்தம் என்ன?",
+      "answer": 4,
+      "unit": "V",
+      "solution": "24/6 = 4 V"
+    }
+  },
+  {
+    "concept": 11,
+    "en": "Divide the voltage across the component by its current. The reverse ratio is conductance.",
+    "ta": "மின்னழுத்தத்தை மின்னோட்டத்தால் வகுக்கவும். தலைகீழ் விகிதம் மின்கடத்துதிறன்.",
+    "example": {
+      "id": "E11-6",
+      "concept": 11,
+      "level": 1,
+      "en": "A resistor carries 6 A with 24 V across it. Find R.",
+      "ta": "மின்தடையில் 24 V மின்னழுத்தமும் 6 A மின்னோட்டமும் உள்ளன. R என்ன?",
+      "answer": 4,
+      "unit": "Ω",
+      "solution": "24/6 = 4 Ω"
+    }
+  },
+  {
+    "concept": 12,
+    "en": "For an ohmic resistor use V = IR. Multiply current by resistance to find the drop.",
+    "ta": "ஓம் விதிப்படி V = IR. மின்னோட்டத்தையும் மின்தடையையும் பெருக்கவும்.",
+    "example": {
+      "id": "E12-6",
+      "concept": 12,
+      "level": 1,
+      "en": "Find the drop across 4 Ω carrying 6 A.",
+      "ta": "4 Ω மின்தடையில் 6 A பாய்கிறது. மின்னழுத்த வீழ்ச்சி என்ன?",
+      "answer": 24,
+      "unit": "V",
+      "solution": "6*4 = 24 V"
+    }
+  },
+  {
+    "concept": 13,
+    "en": "Rearrange V = IR to I = V/R. At fixed voltage a larger resistance reduces current.",
+    "ta": "V = IR இலிருந்து I = V/R கிடைக்கும். மின்னழுத்தம் மாறாவிட்டால் மின்தடை அதிகரிக்கும்போது மின்னோட்டம் குறையும்.",
+    "example": {
+      "id": "E13-6",
+      "concept": 13,
+      "level": 1,
+      "en": "An ideal 24 V source drives one 4 Ω resistor. Find current.",
+      "ta": "24 V மின்மூலத்துடன் ஒரே ஒரு 4 Ω மின்தடை இணைக்கப்பட்டுள்ளது. மின்னோட்டம் என்ன?",
+      "answer": 6,
+      "unit": "A",
+      "solution": "24/4 = 6 A"
+    }
+  },
+  {
+    "concept": 14,
+    "en": "Convert milliamps to amps first. Using the raw number makes the voltage 1000 times too large.",
+    "ta": "முதலில் மில்லி ஆம்பியரை ஆம்பியராக மாற்றவும். பின்னர் மின்தடையால் பெருக்கவும்.",
+    "example": {
+      "id": "E14-6",
+      "concept": 14,
+      "level": 1,
+      "en": "Find the voltage across 4 Ω at 600 mA.",
+      "ta": "4 Ω மின்தடையில் 600 mA பாய்கிறது. மின்னழுத்தம் என்ன?",
+      "answer": 2.4,
+      "unit": "V",
+      "solution": "(600/1000)*4 = 2.4 V"
+    }
+  },
+  {
+    "concept": 15,
+    "en": "Volts divided by kiloohms gives milliamps directly. Do not label this result as amps.",
+    "ta": "வோல்ட்டைக் கிலோ ஓமால் வகுத்தால் நேரடியாக மில்லி ஆம்பியர் கிடைக்கும். அலகைக் கவனிக்கவும்.",
+    "example": {
+      "id": "E15-6",
+      "concept": 15,
+      "level": 1,
+      "en": "Find current in mA at 24 V across 4 kΩ.",
+      "ta": "4 kΩ மின்தடையில் 24 V உள்ளது. மின்னோட்டத்தை mA இல் காணவும்.",
+      "answer": 6,
+      "unit": "mA",
+      "solution": "24/4 = 6 mA"
+    }
+  },
+  {
+    "concept": 16,
+    "en": "One path carries the same current through both resistors. Add their resistances. The result exceeds either value.",
+    "ta": "ஒரே பாதையில் இரண்டிலும் ஒரே மின்னோட்டம் பாயும். இரு மின்தடைகளையும் கூட்டவும். மொத்தம் ஒவ்வொன்றையும் விட அதிகம்.",
+    "example": {
+      "id": "E16-6",
+      "concept": 16,
+      "level": 1,
+      "en": "Two resistors of 6 Ω and 4 Ω are in series. Find total resistance.",
+      "ta": "6 Ω மற்றும் 4 Ω தொடர் இணைப்பில் உள்ளன. மொத்த மின்தடை என்ன?",
+      "answer": 10,
+      "unit": "Ω",
+      "solution": "6+4 = 10 Ω"
+    }
+  },
+  {
+    "concept": 17,
+    "en": "Add all series resistances before dividing the supply voltage. Using just one resistor overestimates current.",
+    "ta": "தொடர் மின்தடைகளைக் கூட்டி மொத்தத்தால் மின்னழுத்தத்தை வகுக்கவும். ஒன்றை மட்டும் பயன்படுத்தினால் விடை அதிகமாகும்.",
+    "example": {
+      "id": "E17-6",
+      "concept": 17,
+      "level": 1,
+      "en": "A 50 V supply drives 6 Ω and 4 Ω in series. Find loop current.",
+      "ta": "50 V மின்மூலத்துடன் 6 Ω மற்றும் 4 Ω தொடராக உள்ளன. சுற்றின் மின்னோட்டம் என்ன?",
+      "answer": 5,
+      "unit": "A",
+      "solution": "50/(6+4) = 5 A"
+    }
+  },
+  {
+    "concept": 18,
+    "en": "Multiply the common current by the chosen resistor. Only equal resistors split the voltage equally.",
+    "ta": "பொது மின்னோட்டத்தைத் தேர்ந்த மின்தடையால் பெருக்கவும். சம மின்தடைகளில் மட்டுமே மின்னழுத்தம் சமமாகப் பிரியும்.",
+    "example": {
+      "id": "E18-6",
+      "concept": 18,
+      "level": 1,
+      "en": "With 50 V across a series pair of 6 Ω and 4 Ω, find the drop across 6 Ω.",
+      "ta": "6 Ω மற்றும் 4 Ω தொடர் இணைப்பில் மொத்தம் 50 V உள்ளது. 6 Ω இல் மின்னழுத்த வீழ்ச்சி என்ன?",
+      "answer": 30,
+      "unit": "V",
+      "solution": "50*6/(6+4) = 30 V"
+    }
+  },
+  {
+    "concept": 19,
+    "en": "Each branch shares both endpoints of the source. Never divide voltage by the branch count.",
+    "ta": "எல்லாக் கிளைகளும் அதே இரு முனைகளுடன் இணைந்துள்ளன. மின்னழுத்தத்தைக் கிளைகளின் எண்ணிக்கையால் வகுக்க வேண்டாம்.",
+    "example": {
+      "id": "E19-6",
+      "concept": 19,
+      "level": 1,
+      "en": "There are 4 branches directly across a 6 V source. Find the voltage across one branch.",
+      "ta": "6 V மின்மூலத்தில் 4 கிளைகள் இணையாக உள்ளன. ஒரு கிளையின் மின்னழுத்தம் என்ன?",
+      "answer": 6,
+      "unit": "V",
+      "solution": "6 = 6 V"
+    }
+  },
+  {
+    "concept": 20,
+    "en": "Use the full branch voltage and that branch’s resistance. Total resistance would give total current.",
+    "ta": "முழு மின்னழுத்தத்தையும் அந்தக் கிளையின் மின்தடையையும் பயன்படுத்தவும். மொத்த மின்தடையைப் பயன்படுத்தினால் மொத்த மின்னோட்டம் கிடைக்கும்.",
+    "example": {
+      "id": "E20-6",
+      "concept": 20,
+      "level": 1,
+      "en": "Across 24 V, 6 Ω and 4 Ω are in parallel. Find current through 6 Ω.",
+      "ta": "24 V இல் 6 Ω மற்றும் 4 Ω இணையாக உள்ளன. 6 Ω வழியே மின்னோட்டம் என்ன?",
+      "answer": 4,
+      "unit": "A",
+      "solution": "24/6 = 4 A"
+    }
+  },
+  {
+    "concept": 21,
+    "en": "In steady state incoming and outgoing currents balance. Subtract the known exit from the total input.",
+    "ta": "நிலையான நிலையில் உள்ளே வரும் மொத்த மின்னோட்டமும் வெளியேறும் மொத்தமும் சமம். தெரிந்த வெளியேற்றத்தைக் கழிக்கவும்.",
+    "example": {
+      "id": "E21-6",
+      "concept": 21,
+      "level": 1,
+      "en": "At a junction 10 A enters and 6 A leaves by one of two exits. Find the other outgoing current.",
+      "ta": "ஒரு சந்தியில் 10 A உள்ளே வருகிறது. இரு வெளியேறும் பாதைகளில் ஒன்றில் 6 A செல்கிறது. மற்றதில் எவ்வளவு?",
+      "answer": 4,
+      "unit": "A",
+      "solution": "10-6 = 4 A"
+    }
+  },
+  {
+    "concept": 22,
+    "en": "At the split the supply feeds both branches. Add outgoing currents, never average them.",
+    "ta": "மின்மூலம் இரு கிளைகளுக்கும் மின்னோட்டம் தருகிறது. கிளை மின்னோட்டங்களைக் கூட்டவும். சராசரி எடுக்க வேண்டாம்.",
+    "example": {
+      "id": "E22-6",
+      "concept": 22,
+      "level": 1,
+      "en": "Only two branches draw 6 A and 4 A. Find supply current.",
+      "ta": "இரண்டு கிளைகள் மட்டுமே 6 A மற்றும் 4 A எடுக்கின்றன. மொத்த மின்னோட்டம் என்ன?",
+      "answer": 10,
+      "unit": "A",
+      "solution": "6+4 = 10 A"
+    }
+  },
+  {
+    "concept": 23,
+    "en": "For identical parallel paths divide one resistance by the number of paths. More paths lower resistance.",
+    "ta": "சமமான இணைக் கிளைகளில் ஒரு மின்தடையைக் கிளைகளின் எண்ணிக்கையால் வகுக்கவும். அதிகப் பாதைகள் மின்தடையைக் குறைக்கும்.",
+    "example": {
+      "id": "E23-6",
+      "concept": 23,
+      "level": 1,
+      "en": "There are 4 equal 24 Ω resistors in parallel. Find equivalent resistance.",
+      "ta": "தலா 24 Ω கொண்ட 4 மின்தடைகள் இணையாக உள்ளன. சமமான மின்தடை என்ன?",
+      "answer": 6,
+      "unit": "Ω",
+      "solution": "24/4 = 6 Ω"
+    }
+  },
+  {
+    "concept": 24,
+    "en": "For two parallel resistors divide their product by their sum. Check that the result is below the smaller resistance.",
+    "ta": "இரு மின்தடைகளின் பெருக்கற்பலனை அவற்றின் கூட்டுத்தொகையால் வகுக்கவும். விடை சிறிய மின்தடையை விடக் குறைவாக இருக்க வேண்டும்.",
+    "example": {
+      "id": "E24-6",
+      "concept": 24,
+      "level": 1,
+      "en": "Find equivalent resistance for 18 Ω and 36 Ω in parallel.",
+      "ta": "18 Ω மற்றும் 36 Ω இணையாக உள்ளன. சமமான மின்தடை என்ன?",
+      "answer": 12,
+      "unit": "Ω",
+      "solution": "18*36/(18+36) = 12 Ω"
+    }
+  },
+  {
+    "concept": 25,
+    "en": "Signed voltage changes around a closed loop sum to zero. Subtract the known drop from the rise.",
+    "ta": "மூடிய சுற்றில் குறியுடன் கூடிய மின்னழுத்த மாற்றங்களின் கூட்டுத்தொகை பூஜ்ஜியம். உயர்விலிருந்து தெரிந்த வீழ்ச்சியைக் கழிக்கவும்.",
+    "example": {
+      "id": "E25-6",
+      "concept": 25,
+      "level": 1,
+      "en": "A loop has one 10 V rise and two drops. One is 4 V. Find the other drop.",
+      "ta": "ஒரு சுற்றில் 10 V உயர்வும் இரு மின்னழுத்த வீழ்ச்சிகளும் உள்ளன. ஒன்று 4 V எனில் மற்றது என்ன?",
+      "answer": 6,
+      "unit": "V",
+      "solution": "10-4 = 6 V"
+    }
+  },
+  {
+    "concept": 26,
+    "en": "Opposing sources subtract. Divide the magnitude of the net voltage by total resistance.",
+    "ta": "எதிரெதிரான மின்மூலங்களின் மின்னழுத்தங்களைக் கழிக்கவும். வேறுபாட்டின் அளவை மொத்த மின்தடையால் வகுக்கவும்.",
+    "example": {
+      "id": "E26-6",
+      "concept": 26,
+      "level": 1,
+      "en": "Two sources of 28 V and 4 V oppose each other in one loop with 6 Ω. Find current magnitude.",
+      "ta": "ஒரே சுற்றில் 28 V மற்றும் 4 V மின்மூலங்கள் எதிரெதிராக உள்ளன. மொத்த மின்தடை 6 Ω. மின்னோட்டத்தின் அளவு என்ன?",
+      "answer": 4,
+      "unit": "A",
+      "solution": "(28-4)/6 = 4 A"
+    }
+  },
+  {
+    "concept": 27,
+    "en": "Reduce the parallel pair first. Add the series resistor and divide the source voltage by this total.",
+    "ta": "முதலில் இணைத் தொகுதியின் சமமான மின்தடையைக் காணவும். தொடர் மின்தடையைக் கூட்டி மொத்தத்தால் மின்னழுத்தத்தை வகுக்கவும்.",
+    "example": {
+      "id": "E27-6",
+      "concept": 27,
+      "level": 1,
+      "en": "A 64 V source feeds 4 Ω in series with a parallel pair of 18 Ω and 36 Ω. Find supply current.",
+      "ta": "18 Ω மற்றும் 36 Ω இணையாக உள்ளன. இத்தொகுதியுடன் 4 Ω தொடராக உள்ளது. 64 V மின்மூலத்தின் மின்னோட்டம் என்ன?",
+      "answer": 4,
+      "unit": "A",
+      "solution": "64/(4+18*36/(18+36)) = 4 A"
+    }
+  },
+  {
+    "concept": 28,
+    "en": "Power is the rate of energy transfer. Multiply volts by amps. Watts measure power, joules measure energy.",
+    "ta": "திறன் என்பது ஆற்றல் பரிமாற்ற வீதம். வோல்ட்டையும் ஆம்பியரையும் பெருக்கவும். திறனின் அலகு வாட்.",
+    "example": {
+      "id": "E28-6",
+      "concept": 28,
+      "level": 1,
+      "en": "A load draws 6 A at 4 V. Find power.",
+      "ta": "4 V இல் ஒரு சாதனம் 6 A எடுக்கிறது. திறன் என்ன?",
+      "answer": 24,
+      "unit": "W",
+      "solution": "6*4 = 24 W"
+    }
+  },
+  {
+    "concept": 29,
+    "en": "Substitute V = IR into P = VI to get P = I²R. Using IR alone gives voltage.",
+    "ta": "P = VI இல் V = IR எனப் பதிலிட்டால் P = I²R. IR மட்டும் மின்னழுத்தத்தைக் கொடுக்கும்.",
+    "example": {
+      "id": "E29-6",
+      "concept": 29,
+      "level": 1,
+      "en": "A 4 Ω resistor carries 6 A. Find power dissipated.",
+      "ta": "4 Ω மின்தடையில் 6 A பாய்கிறது. வெப்பமாக வெளிப்படும் திறன் என்ன?",
+      "answer": 144,
+      "unit": "W",
+      "solution": "6*6*4 = 144 W"
+    }
+  },
+  {
+    "concept": 30,
+    "en": "Multiply constant power by duration in seconds for joules. Convert minutes before using this rule.",
+    "ta": "நிலையான திறனை வினாடிகளில் உள்ள காலத்தால் பெருக்கினால் ஜூல் கிடைக்கும். நிமிடங்களை முதலில் வினாடிகளாக மாற்றவும்.",
+    "example": {
+      "id": "E30-6",
+      "concept": 30,
+      "level": 1,
+      "en": "A constant 6 W load runs for 4 seconds. Find energy used.",
+      "ta": "6 W திறனுள்ள சாதனம் 4 வினாடிகள் இயங்குகிறது. செலவான ஆற்றல் என்ன?",
+      "answer": 24,
+      "unit": "J",
+      "solution": "6*4 = 24 J"
+    }
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "entities": {
+    "LearnerProfile": {
+      "title": "LearnerProfile",
+      "description": "Private summary profile for a LearnBridge learner.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "maxLength": 80 },
+        "educationLevel": { "type": "string", "enum": ["", "high_school", "diploma", "undergraduate", "self_learner"] },
+        "targetConceptId": { "type": "integer" },
+        "sessionsCount": { "type": "integer" },
+        "masteredCount": { "type": "integer" },
+        "openGapsCount": { "type": "integer" },
+        "attemptsCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "targetConceptId", "sessionsCount", "masteredCount", "openGapsCount", "attemptsCount", "updatedAt"]
+    },
+    "Preferences": {
+      "title": "Preferences",
+      "description": "Language, learning style, theme, and accessibility settings scoped to one user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "language": { "type": "string", "enum": ["en", "ta"] },
+        "explanationDifficulty": { "type": "string", "enum": ["simple", "standard", "detailed"] },
+        "learningStyle": { "type": "string", "enum": ["visual", "step_by_step", "audio", "mixed"] },
+        "theme": { "type": "string", "enum": ["light", "dark"] },
+        "onboardingCompleted": { "type": "boolean" },
+        "readAloud": { "type": "boolean" },
+        "speechRate": { "type": "number" },
+        "highContrast": { "type": "boolean" },
+        "fontScale": { "type": "string", "enum": ["normal", "large", "xlarge"] },
+        "reducedMotion": { "type": "boolean" },
+        "lowBandwidth": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "language", "explanationDifficulty", "learningStyle", "theme", "onboardingCompleted", "readAloud", "speechRate", "highContrast", "fontScale", "reducedMotion", "lowBandwidth", "updatedAt"]
+    },
+    "ConceptMastery": {
+      "title": "ConceptMastery",
+      "description": "Per-concept mastery status for a learner.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "conceptId": { "type": "integer" },
+        "status": { "type": "string", "enum": ["unassessed", "learning", "gap", "needs_revision", "mastered", "objective"] },
+        "independentReassessmentCorrect": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "conceptId", "status", "independentReassessmentCorrect", "updatedAt"]
+    },
+    "DocumentMeta": {
+      "title": "DocumentMeta",
+      "description": "Metadata for uploaded study materials owned by a user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "fileType": { "type": "string", "enum": ["pdf", "image", "text"] },
+        "pageCount": { "type": "integer" },
+        "uploadedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "title", "fileType", "pageCount", "uploadedAt"]
+    }
+  },
+  "firestore": {
+    "/learnerProfiles/{userId}": {
+      "schema": { "$ref": "#/entities/LearnerProfile" },
+      "description": "User-scoped learner profile summary."
+    },
+    "/preferences/{userId}": {
+      "schema": { "$ref": "#/entities/Preferences" },
+      "description": "User-scoped language, theme, and accessibility preferences."
+    },
+    "/conceptMastery/{userId}/items/{conceptId}": {
+      "schema": { "$ref": "#/entities/ConceptMastery" },
+      "description": "User-scoped concept mastery records."
+    },
+    "/documents/{userId}/items/{docId}": {
+      "schema": { "$ref": "#/entities/DocumentMeta" },
+      "description": "User-scoped uploaded document metadata."
+    }
+  }
+}

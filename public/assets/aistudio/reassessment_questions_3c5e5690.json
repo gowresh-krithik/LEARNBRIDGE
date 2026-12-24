@@ -1,0 +1,602 @@
+[
+  {
+    "id": "R01-4",
+    "concept": 1,
+    "level": 2,
+    "en": "Find 7 + 3.",
+    "ta": "7 + 3 எவ்வளவு?",
+    "answer": 10,
+    "unit": "",
+    "solution": "7+3 = 10"
+  },
+  {
+    "id": "R01-5",
+    "concept": 1,
+    "level": 3,
+    "en": "Find 13 + 8.",
+    "ta": "13 + 8 எவ்வளவு?",
+    "answer": 21,
+    "unit": "",
+    "solution": "13+8 = 21"
+  },
+  {
+    "id": "R02-4",
+    "concept": 2,
+    "level": 2,
+    "en": "Find 10 − 3.",
+    "ta": "10 − 3 எவ்வளவு?",
+    "answer": 7,
+    "unit": "",
+    "solution": "10-3 = 7"
+  },
+  {
+    "id": "R02-5",
+    "concept": 2,
+    "level": 3,
+    "en": "Find 21 − 8.",
+    "ta": "21 − 8 எவ்வளவு?",
+    "answer": 13,
+    "unit": "",
+    "solution": "21-8 = 13"
+  },
+  {
+    "id": "R03-4",
+    "concept": 3,
+    "level": 2,
+    "en": "Find 7 × 3.",
+    "ta": "7 × 3 எவ்வளவு?",
+    "answer": 21,
+    "unit": "",
+    "solution": "7*3 = 21"
+  },
+  {
+    "id": "R03-5",
+    "concept": 3,
+    "level": 3,
+    "en": "Find 13 × 8.",
+    "ta": "13 × 8 எவ்வளவு?",
+    "answer": 104,
+    "unit": "",
+    "solution": "13*8 = 104"
+  },
+  {
+    "id": "R04-4",
+    "concept": 4,
+    "level": 2,
+    "en": "Find 21 ÷ 3.",
+    "ta": "21 ÷ 3 எவ்வளவு?",
+    "answer": 7,
+    "unit": "",
+    "solution": "21/3 = 7"
+  },
+  {
+    "id": "R04-5",
+    "concept": 4,
+    "level": 3,
+    "en": "Find 104 ÷ 8.",
+    "ta": "104 ÷ 8 எவ்வளவு?",
+    "answer": 13,
+    "unit": "",
+    "solution": "104/8 = 13"
+  },
+  {
+    "id": "R05-4",
+    "concept": 5,
+    "level": 2,
+    "en": "If 3x = 21, find x.",
+    "ta": "3x = 21 எனில் x எவ்வளவு?",
+    "answer": 7,
+    "unit": "",
+    "solution": "21/3 = 7"
+  },
+  {
+    "id": "R05-5",
+    "concept": 5,
+    "level": 3,
+    "en": "If 8x = 104, find x.",
+    "ta": "8x = 104 எனில் x எவ்வளவு?",
+    "answer": 13,
+    "unit": "",
+    "solution": "104/8 = 13"
+  },
+  {
+    "id": "R06-4",
+    "concept": 6,
+    "level": 2,
+    "en": "Convert 700 mA to A.",
+    "ta": "700 mA ஐ A ஆக மாற்றவும்.",
+    "answer": 0.7,
+    "unit": "A",
+    "solution": "700/1000 = 0.7 A"
+  },
+  {
+    "id": "R06-5",
+    "concept": 6,
+    "level": 3,
+    "en": "Convert 1300 mA to A.",
+    "ta": "1300 mA ஐ A ஆக மாற்றவும்.",
+    "answer": 1.3,
+    "unit": "A",
+    "solution": "1300/1000 = 1.3 A"
+  },
+  {
+    "id": "R07-4",
+    "concept": 7,
+    "level": 2,
+    "en": "Convert 3 kΩ to Ω.",
+    "ta": "3 kΩ ஐ Ω ஆக மாற்றவும்.",
+    "answer": 3000,
+    "unit": "Ω",
+    "solution": "3*1000 = 3000 Ω"
+  },
+  {
+    "id": "R07-5",
+    "concept": 7,
+    "level": 3,
+    "en": "Convert 8 kΩ to Ω.",
+    "ta": "8 kΩ ஐ Ω ஆக மாற்றவும்.",
+    "answer": 8000,
+    "unit": "Ω",
+    "solution": "8*1000 = 8000 Ω"
+  },
+  {
+    "id": "R08-4",
+    "concept": 8,
+    "level": 2,
+    "en": "Each pulse carries 7 C. How much charge passes in 3 identical pulses?",
+    "ta": "ஒரு துடிப்பில் 7 C மின்னூட்டம் செல்கிறது. 3 துடிப்புகளில் மொத்தம் எவ்வளவு?",
+    "answer": 21,
+    "unit": "C",
+    "solution": "7*3 = 21 C"
+  },
+  {
+    "id": "R08-5",
+    "concept": 8,
+    "level": 3,
+    "en": "Each pulse carries 13 C. How much charge passes in 8 identical pulses?",
+    "ta": "ஒரு துடிப்பில் 13 C மின்னூட்டம் செல்கிறது. 8 துடிப்புகளில் மொத்தம் எவ்வளவு?",
+    "answer": 104,
+    "unit": "C",
+    "solution": "13*8 = 104 C"
+  },
+  {
+    "id": "R09-4",
+    "concept": 9,
+    "level": 2,
+    "en": "A wire carries 21 C in 3 s. Find average current.",
+    "ta": "3 வினாடிகளில் 21 C மின்னூட்டம் செல்கிறது. சராசரி மின்னோட்டம் என்ன?",
+    "answer": 7,
+    "unit": "A",
+    "solution": "21/3 = 7 A"
+  },
+  {
+    "id": "R09-5",
+    "concept": 9,
+    "level": 3,
+    "en": "A wire carries 104 C in 8 s. Find average current.",
+    "ta": "8 வினாடிகளில் 104 C மின்னூட்டம் செல்கிறது. சராசரி மின்னோட்டம் என்ன?",
+    "answer": 13,
+    "unit": "A",
+    "solution": "104/8 = 13 A"
+  },
+  {
+    "id": "R10-4",
+    "concept": 10,
+    "level": 2,
+    "en": "A source supplies 21 J to 7 C. Find its voltage.",
+    "ta": "7 C மின்னூட்டத்திற்கு 21 J ஆற்றல் கிடைக்கிறது. மின்னழுத்தம் என்ன?",
+    "answer": 3,
+    "unit": "V",
+    "solution": "21/7 = 3 V"
+  },
+  {
+    "id": "R10-5",
+    "concept": 10,
+    "level": 3,
+    "en": "A source supplies 104 J to 13 C. Find its voltage.",
+    "ta": "13 C மின்னூட்டத்திற்கு 104 J ஆற்றல் கிடைக்கிறது. மின்னழுத்தம் என்ன?",
+    "answer": 8,
+    "unit": "V",
+    "solution": "104/13 = 8 V"
+  },
+  {
+    "id": "R11-4",
+    "concept": 11,
+    "level": 2,
+    "en": "A resistor carries 7 A with 21 V across it. Find R.",
+    "ta": "மின்தடையில் 21 V மின்னழுத்தமும் 7 A மின்னோட்டமும் உள்ளன. R என்ன?",
+    "answer": 3,
+    "unit": "Ω",
+    "solution": "21/7 = 3 Ω"
+  },
+  {
+    "id": "R11-5",
+    "concept": 11,
+    "level": 3,
+    "en": "A resistor carries 13 A with 104 V across it. Find R.",
+    "ta": "மின்தடையில் 104 V மின்னழுத்தமும் 13 A மின்னோட்டமும் உள்ளன. R என்ன?",
+    "answer": 8,
+    "unit": "Ω",
+    "solution": "104/13 = 8 Ω"
+  },
+  {
+    "id": "R12-4",
+    "concept": 12,
+    "level": 2,
+    "en": "Find the drop across 3 Ω carrying 7 A.",
+    "ta": "3 Ω மின்தடையில் 7 A பாய்கிறது. மின்னழுத்த வீழ்ச்சி என்ன?",
+    "answer": 21,
+    "unit": "V",
+    "solution": "7*3 = 21 V"
+  },
+  {
+    "id": "R12-5",
+    "concept": 12,
+    "level": 3,
+    "en": "Find the drop across 8 Ω carrying 13 A.",
+    "ta": "8 Ω மின்தடையில் 13 A பாய்கிறது. மின்னழுத்த வீழ்ச்சி என்ன?",
+    "answer": 104,
+    "unit": "V",
+    "solution": "13*8 = 104 V"
+  },
+  {
+    "id": "R13-4",
+    "concept": 13,
+    "level": 2,
+    "en": "An ideal 21 V source drives one 3 Ω resistor. Find current.",
+    "ta": "21 V மின்மூலத்துடன் ஒரே ஒரு 3 Ω மின்தடை இணைக்கப்பட்டுள்ளது. மின்னோட்டம் என்ன?",
+    "answer": 7,
+    "unit": "A",
+    "solution": "21/3 = 7 A"
+  },
+  {
+    "id": "R13-5",
+    "concept": 13,
+    "level": 3,
+    "en": "An ideal 104 V source drives one 8 Ω resistor. Find current.",
+    "ta": "104 V மின்மூலத்துடன் ஒரே ஒரு 8 Ω மின்தடை இணைக்கப்பட்டுள்ளது. மின்னோட்டம் என்ன?",
+    "answer": 13,
+    "unit": "A",
+    "solution": "104/8 = 13 A"
+  },
+  {
+    "id": "R14-4",
+    "concept": 14,
+    "level": 2,
+    "en": "Find the voltage across 3 Ω at 700 mA.",
+    "ta": "3 Ω மின்தடையில் 700 mA பாய்கிறது. மின்னழுத்தம் என்ன?",
+    "answer": 2.1,
+    "unit": "V",
+    "solution": "(700/1000)*3 = 2.1 V"
+  },
+  {
+    "id": "R14-5",
+    "concept": 14,
+    "level": 3,
+    "en": "Find the voltage across 8 Ω at 1300 mA.",
+    "ta": "8 Ω மின்தடையில் 1300 mA பாய்கிறது. மின்னழுத்தம் என்ன?",
+    "answer": 10.4,
+    "unit": "V",
+    "solution": "(1300/1000)*8 = 10.4 V"
+  },
+  {
+    "id": "R15-4",
+    "concept": 15,
+    "level": 2,
+    "en": "Find current in mA at 21 V across 3 kΩ.",
+    "ta": "3 kΩ மின்தடையில் 21 V உள்ளது. மின்னோட்டத்தை mA இல் காணவும்.",
+    "answer": 7,
+    "unit": "mA",
+    "solution": "21/3 = 7 mA"
+  },
+  {
+    "id": "R15-5",
+    "concept": 15,
+    "level": 3,
+    "en": "Find current in mA at 104 V across 8 kΩ.",
+    "ta": "8 kΩ மின்தடையில் 104 V உள்ளது. மின்னோட்டத்தை mA இல் காணவும்.",
+    "answer": 13,
+    "unit": "mA",
+    "solution": "104/8 = 13 mA"
+  },
+  {
+    "id": "R16-4",
+    "concept": 16,
+    "level": 2,
+    "en": "Two resistors of 7 Ω and 3 Ω are in series. Find total resistance.",
+    "ta": "7 Ω மற்றும் 3 Ω தொடர் இணைப்பில் உள்ளன. மொத்த மின்தடை என்ன?",
+    "answer": 10,
+    "unit": "Ω",
+    "solution": "7+3 = 10 Ω"
+  },
+  {
+    "id": "R16-5",
+    "concept": 16,
+    "level": 3,
+    "en": "Two resistors of 13 Ω and 8 Ω are in series. Find total resistance.",
+    "ta": "13 Ω மற்றும் 8 Ω தொடர் இணைப்பில் உள்ளன. மொத்த மின்தடை என்ன?",
+    "answer": 21,
+    "unit": "Ω",
+    "solution": "13+8 = 21 Ω"
+  },
+  {
+    "id": "R17-4",
+    "concept": 17,
+    "level": 2,
+    "en": "A 40 V supply drives 7 Ω and 3 Ω in series. Find loop current.",
+    "ta": "40 V மின்மூலத்துடன் 7 Ω மற்றும் 3 Ω தொடராக உள்ளன. சுற்றின் மின்னோட்டம் என்ன?",
+    "answer": 4,
+    "unit": "A",
+    "solution": "40/(7+3) = 4 A"
+  },
+  {
+    "id": "R17-5",
+    "concept": 17,
+    "level": 3,
+    "en": "A 189 V supply drives 13 Ω and 8 Ω in series. Find loop current.",
+    "ta": "189 V மின்மூலத்துடன் 13 Ω மற்றும் 8 Ω தொடராக உள்ளன. சுற்றின் மின்னோட்டம் என்ன?",
+    "answer": 9,
+    "unit": "A",
+    "solution": "189/(13+8) = 9 A"
+  },
+  {
+    "id": "R18-4",
+    "concept": 18,
+    "level": 2,
+    "en": "With 40 V across a series pair of 7 Ω and 3 Ω, find the drop across 7 Ω.",
+    "ta": "7 Ω மற்றும் 3 Ω தொடர் இணைப்பில் மொத்தம் 40 V உள்ளது. 7 Ω இல் மின்னழுத்த வீழ்ச்சி என்ன?",
+    "answer": 28,
+    "unit": "V",
+    "solution": "40*7/(7+3) = 28 V"
+  },
+  {
+    "id": "R18-5",
+    "concept": 18,
+    "level": 3,
+    "en": "With 189 V across a series pair of 13 Ω and 8 Ω, find the drop across 13 Ω.",
+    "ta": "13 Ω மற்றும் 8 Ω தொடர் இணைப்பில் மொத்தம் 189 V உள்ளது. 13 Ω இல் மின்னழுத்த வீழ்ச்சி என்ன?",
+    "answer": 117,
+    "unit": "V",
+    "solution": "189*13/(13+8) = 117 V"
+  },
+  {
+    "id": "R19-4",
+    "concept": 19,
+    "level": 2,
+    "en": "There are 3 branches directly across a 7 V source. Find the voltage across one branch.",
+    "ta": "7 V மின்மூலத்தில் 3 கிளைகள் இணையாக உள்ளன. ஒரு கிளையின் மின்னழுத்தம் என்ன?",
+    "answer": 7,
+    "unit": "V",
+    "solution": "7 = 7 V"
+  },
+  {
+    "id": "R19-5",
+    "concept": 19,
+    "level": 3,
+    "en": "There are 8 branches directly across a 13 V source. Find the voltage across one branch.",
+    "ta": "13 V மின்மூலத்தில் 8 கிளைகள் இணையாக உள்ளன. ஒரு கிளையின் மின்னழுத்தம் என்ன?",
+    "answer": 13,
+    "unit": "V",
+    "solution": "13 = 13 V"
+  },
+  {
+    "id": "R20-4",
+    "concept": 20,
+    "level": 2,
+    "en": "Across 21 V, 7 Ω and 3 Ω are in parallel. Find current through 7 Ω.",
+    "ta": "21 V இல் 7 Ω மற்றும் 3 Ω இணையாக உள்ளன. 7 Ω வழியே மின்னோட்டம் என்ன?",
+    "answer": 3,
+    "unit": "A",
+    "solution": "21/7 = 3 A"
+  },
+  {
+    "id": "R20-5",
+    "concept": 20,
+    "level": 3,
+    "en": "Across 104 V, 13 Ω and 8 Ω are in parallel. Find current through 13 Ω.",
+    "ta": "104 V இல் 13 Ω மற்றும் 8 Ω இணையாக உள்ளன. 13 Ω வழியே மின்னோட்டம் என்ன?",
+    "answer": 8,
+    "unit": "A",
+    "solution": "104/13 = 8 A"
+  },
+  {
+    "id": "R21-4",
+    "concept": 21,
+    "level": 2,
+    "en": "At a junction 10 A enters and 7 A leaves by one of two exits. Find the other outgoing current.",
+    "ta": "ஒரு சந்தியில் 10 A உள்ளே வருகிறது. இரு வெளியேறும் பாதைகளில் ஒன்றில் 7 A செல்கிறது. மற்றதில் எவ்வளவு?",
+    "answer": 3,
+    "unit": "A",
+    "solution": "10-7 = 3 A"
+  },
+  {
+    "id": "R21-5",
+    "concept": 21,
+    "level": 3,
+    "en": "At a junction 21 A enters and 13 A leaves by one of two exits. Find the other outgoing current.",
+    "ta": "ஒரு சந்தியில் 21 A உள்ளே வருகிறது. இரு வெளியேறும் பாதைகளில் ஒன்றில் 13 A செல்கிறது. மற்றதில் எவ்வளவு?",
+    "answer": 8,
+    "unit": "A",
+    "solution": "21-13 = 8 A"
+  },
+  {
+    "id": "R22-4",
+    "concept": 22,
+    "level": 2,
+    "en": "Only two branches draw 7 A and 3 A. Find supply current.",
+    "ta": "இரண்டு கிளைகள் மட்டுமே 7 A மற்றும் 3 A எடுக்கின்றன. மொத்த மின்னோட்டம் என்ன?",
+    "answer": 10,
+    "unit": "A",
+    "solution": "7+3 = 10 A"
+  },
+  {
+    "id": "R22-5",
+    "concept": 22,
+    "level": 3,
+    "en": "Only two branches draw 13 A and 8 A. Find supply current.",
+    "ta": "இரண்டு கிளைகள் மட்டுமே 13 A மற்றும் 8 A எடுக்கின்றன. மொத்த மின்னோட்டம் என்ன?",
+    "answer": 21,
+    "unit": "A",
+    "solution": "13+8 = 21 A"
+  },
+  {
+    "id": "R23-4",
+    "concept": 23,
+    "level": 2,
+    "en": "There are 3 equal 21 Ω resistors in parallel. Find equivalent resistance.",
+    "ta": "தலா 21 Ω கொண்ட 3 மின்தடைகள் இணையாக உள்ளன. சமமான மின்தடை என்ன?",
+    "answer": 7,
+    "unit": "Ω",
+    "solution": "21/3 = 7 Ω"
+  },
+  {
+    "id": "R23-5",
+    "concept": 23,
+    "level": 3,
+    "en": "There are 8 equal 104 Ω resistors in parallel. Find equivalent resistance.",
+    "ta": "தலா 104 Ω கொண்ட 8 மின்தடைகள் இணையாக உள்ளன. சமமான மின்தடை என்ன?",
+    "answer": 13,
+    "unit": "Ω",
+    "solution": "104/8 = 13 Ω"
+  },
+  {
+    "id": "R24-4",
+    "concept": 24,
+    "level": 2,
+    "en": "Find equivalent resistance for 21 Ω and 42 Ω in parallel.",
+    "ta": "21 Ω மற்றும் 42 Ω இணையாக உள்ளன. சமமான மின்தடை என்ன?",
+    "answer": 14,
+    "unit": "Ω",
+    "solution": "21*42/(21+42) = 14 Ω"
+  },
+  {
+    "id": "R24-5",
+    "concept": 24,
+    "level": 3,
+    "en": "Find equivalent resistance for 39 Ω and 78 Ω in parallel.",
+    "ta": "39 Ω மற்றும் 78 Ω இணையாக உள்ளன. சமமான மின்தடை என்ன?",
+    "answer": 26,
+    "unit": "Ω",
+    "solution": "39*78/(39+78) = 26 Ω"
+  },
+  {
+    "id": "R25-4",
+    "concept": 25,
+    "level": 2,
+    "en": "A loop has one 10 V rise and two drops. One is 3 V. Find the other drop.",
+    "ta": "ஒரு சுற்றில் 10 V உயர்வும் இரு மின்னழுத்த வீழ்ச்சிகளும் உள்ளன. ஒன்று 3 V எனில் மற்றது என்ன?",
+    "answer": 7,
+    "unit": "V",
+    "solution": "10-3 = 7 V"
+  },
+  {
+    "id": "R25-5",
+    "concept": 25,
+    "level": 3,
+    "en": "A loop has one 21 V rise and two drops. One is 8 V. Find the other drop.",
+    "ta": "ஒரு சுற்றில் 21 V உயர்வும் இரு மின்னழுத்த வீழ்ச்சிகளும் உள்ளன. ஒன்று 8 V எனில் மற்றது என்ன?",
+    "answer": 13,
+    "unit": "V",
+    "solution": "21-8 = 13 V"
+  },
+  {
+    "id": "R26-4",
+    "concept": 26,
+    "level": 2,
+    "en": "Two sources of 24 V and 3 V oppose each other in one loop with 7 Ω. Find current magnitude.",
+    "ta": "ஒரே சுற்றில் 24 V மற்றும் 3 V மின்மூலங்கள் எதிரெதிராக உள்ளன. மொத்த மின்தடை 7 Ω. மின்னோட்டத்தின் அளவு என்ன?",
+    "answer": 3,
+    "unit": "A",
+    "solution": "(24-3)/7 = 3 A"
+  },
+  {
+    "id": "R26-5",
+    "concept": 26,
+    "level": 3,
+    "en": "Two sources of 112 V and 8 V oppose each other in one loop with 13 Ω. Find current magnitude.",
+    "ta": "ஒரே சுற்றில் 112 V மற்றும் 8 V மின்மூலங்கள் எதிரெதிராக உள்ளன. மொத்த மின்தடை 13 Ω. மின்னோட்டத்தின் அளவு என்ன?",
+    "answer": 8,
+    "unit": "A",
+    "solution": "(112-8)/13 = 8 A"
+  },
+  {
+    "id": "R27-4",
+    "concept": 27,
+    "level": 2,
+    "en": "A 51 V source feeds 3 Ω in series with a parallel pair of 21 Ω and 42 Ω. Find supply current.",
+    "ta": "21 Ω மற்றும் 42 Ω இணையாக உள்ளன. இத்தொகுதியுடன் 3 Ω தொடராக உள்ளது. 51 V மின்மூலத்தின் மின்னோட்டம் என்ன?",
+    "answer": 3,
+    "unit": "A",
+    "solution": "51/(3+21*42/(21+42)) = 3 A"
+  },
+  {
+    "id": "R27-5",
+    "concept": 27,
+    "level": 3,
+    "en": "A 272 V source feeds 8 Ω in series with a parallel pair of 39 Ω and 78 Ω. Find supply current.",
+    "ta": "39 Ω மற்றும் 78 Ω இணையாக உள்ளன. இத்தொகுதியுடன் 8 Ω தொடராக உள்ளது. 272 V மின்மூலத்தின் மின்னோட்டம் என்ன?",
+    "answer": 8,
+    "unit": "A",
+    "solution": "272/(8+39*78/(39+78)) = 8 A"
+  },
+  {
+    "id": "R28-4",
+    "concept": 28,
+    "level": 2,
+    "en": "A load draws 7 A at 3 V. Find power.",
+    "ta": "3 V இல் ஒரு சாதனம் 7 A எடுக்கிறது. திறன் என்ன?",
+    "answer": 21,
+    "unit": "W",
+    "solution": "7*3 = 21 W"
+  },
+  {
+    "id": "R28-5",
+    "concept": 28,
+    "level": 3,
+    "en": "A load draws 13 A at 8 V. Find power.",
+    "ta": "8 V இல் ஒரு சாதனம் 13 A எடுக்கிறது. திறன் என்ன?",
+    "answer": 104,
+    "unit": "W",
+    "solution": "13*8 = 104 W"
+  },
+  {
+    "id": "R29-4",
+    "concept": 29,
+    "level": 2,
+    "en": "A 3 Ω resistor carries 7 A. Find power dissipated.",
+    "ta": "3 Ω மின்தடையில் 7 A பாய்கிறது. வெப்பமாக வெளிப்படும் திறன் என்ன?",
+    "answer": 147,
+    "unit": "W",
+    "solution": "7*7*3 = 147 W"
+  },
+  {
+    "id": "R29-5",
+    "concept": 29,
+    "level": 3,
+    "en": "A 8 Ω resistor carries 13 A. Find power dissipated.",
+    "ta": "8 Ω மின்தடையில் 13 A பாய்கிறது. வெப்பமாக வெளிப்படும் திறன் என்ன?",
+    "answer": 1352,
+    "unit": "W",
+    "solution": "13*13*8 = 1352 W"
+  },
+  {
+    "id": "R30-4",
+    "concept": 30,
+    "level": 2,
+    "en": "A constant 7 W load runs for 3 seconds. Find energy used.",
+    "ta": "7 W திறனுள்ள சாதனம் 3 வினாடிகள் இயங்குகிறது. செலவான ஆற்றல் என்ன?",
+    "answer": 21,
+    "unit": "J",
+    "solution": "7*3 = 21 J"
+  },
+  {
+    "id": "R30-5",
+    "concept": 30,
+    "level": 3,
+    "en": "A constant 13 W load runs for 8 seconds. Find energy used.",
+    "ta": "13 W திறனுள்ள சாதனம் 8 வினாடிகள் இயங்குகிறது. செலவான ஆற்றல் என்ன?",
+    "answer": 104,
+    "unit": "J",
+    "solution": "13*8 = 104 J"
+  }
+]

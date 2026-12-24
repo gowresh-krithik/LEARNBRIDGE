@@ -1,0 +1,902 @@
+[
+  {
+    "id": "D01-1",
+    "concept": 1,
+    "level": 1,
+    "en": "Find 4 + 2.",
+    "ta": "4 + 2 எவ்வளவு?",
+    "answer": 6,
+    "unit": "",
+    "solution": "4+2 = 6"
+  },
+  {
+    "id": "D01-2",
+    "concept": 1,
+    "level": 2,
+    "en": "Find 9 + 5.",
+    "ta": "9 + 5 எவ்வளவு?",
+    "answer": 14,
+    "unit": "",
+    "solution": "9+5 = 14"
+  },
+  {
+    "id": "D01-3",
+    "concept": 1,
+    "level": 3,
+    "en": "Find 17 + 12.",
+    "ta": "17 + 12 எவ்வளவு?",
+    "answer": 29,
+    "unit": "",
+    "solution": "17+12 = 29"
+  },
+  {
+    "id": "D02-1",
+    "concept": 2,
+    "level": 1,
+    "en": "Find 6 − 2.",
+    "ta": "6 − 2 எவ்வளவு?",
+    "answer": 4,
+    "unit": "",
+    "solution": "6-2 = 4"
+  },
+  {
+    "id": "D02-2",
+    "concept": 2,
+    "level": 2,
+    "en": "Find 14 − 5.",
+    "ta": "14 − 5 எவ்வளவு?",
+    "answer": 9,
+    "unit": "",
+    "solution": "14-5 = 9"
+  },
+  {
+    "id": "D02-3",
+    "concept": 2,
+    "level": 3,
+    "en": "Find 29 − 12.",
+    "ta": "29 − 12 எவ்வளவு?",
+    "answer": 17,
+    "unit": "",
+    "solution": "29-12 = 17"
+  },
+  {
+    "id": "D03-1",
+    "concept": 3,
+    "level": 1,
+    "en": "Find 4 × 2.",
+    "ta": "4 × 2 எவ்வளவு?",
+    "answer": 8,
+    "unit": "",
+    "solution": "4*2 = 8"
+  },
+  {
+    "id": "D03-2",
+    "concept": 3,
+    "level": 2,
+    "en": "Find 9 × 5.",
+    "ta": "9 × 5 எவ்வளவு?",
+    "answer": 45,
+    "unit": "",
+    "solution": "9*5 = 45"
+  },
+  {
+    "id": "D03-3",
+    "concept": 3,
+    "level": 3,
+    "en": "Find 17 × 12.",
+    "ta": "17 × 12 எவ்வளவு?",
+    "answer": 204,
+    "unit": "",
+    "solution": "17*12 = 204"
+  },
+  {
+    "id": "D04-1",
+    "concept": 4,
+    "level": 1,
+    "en": "Find 8 ÷ 2.",
+    "ta": "8 ÷ 2 எவ்வளவு?",
+    "answer": 4,
+    "unit": "",
+    "solution": "8/2 = 4"
+  },
+  {
+    "id": "D04-2",
+    "concept": 4,
+    "level": 2,
+    "en": "Find 45 ÷ 5.",
+    "ta": "45 ÷ 5 எவ்வளவு?",
+    "answer": 9,
+    "unit": "",
+    "solution": "45/5 = 9"
+  },
+  {
+    "id": "D04-3",
+    "concept": 4,
+    "level": 3,
+    "en": "Find 204 ÷ 12.",
+    "ta": "204 ÷ 12 எவ்வளவு?",
+    "answer": 17,
+    "unit": "",
+    "solution": "204/12 = 17"
+  },
+  {
+    "id": "D05-1",
+    "concept": 5,
+    "level": 1,
+    "en": "If 2x = 8, find x.",
+    "ta": "2x = 8 எனில் x எவ்வளவு?",
+    "answer": 4,
+    "unit": "",
+    "solution": "8/2 = 4"
+  },
+  {
+    "id": "D05-2",
+    "concept": 5,
+    "level": 2,
+    "en": "If 5x = 45, find x.",
+    "ta": "5x = 45 எனில் x எவ்வளவு?",
+    "answer": 9,
+    "unit": "",
+    "solution": "45/5 = 9"
+  },
+  {
+    "id": "D05-3",
+    "concept": 5,
+    "level": 3,
+    "en": "If 12x = 204, find x.",
+    "ta": "12x = 204 எனில் x எவ்வளவு?",
+    "answer": 17,
+    "unit": "",
+    "solution": "204/12 = 17"
+  },
+  {
+    "id": "D06-1",
+    "concept": 6,
+    "level": 1,
+    "en": "Convert 400 mA to A.",
+    "ta": "400 mA ஐ A ஆக மாற்றவும்.",
+    "answer": 0.4,
+    "unit": "A",
+    "solution": "400/1000 = 0.4 A"
+  },
+  {
+    "id": "D06-2",
+    "concept": 6,
+    "level": 2,
+    "en": "Convert 900 mA to A.",
+    "ta": "900 mA ஐ A ஆக மாற்றவும்.",
+    "answer": 0.9,
+    "unit": "A",
+    "solution": "900/1000 = 0.9 A"
+  },
+  {
+    "id": "D06-3",
+    "concept": 6,
+    "level": 3,
+    "en": "Convert 1700 mA to A.",
+    "ta": "1700 mA ஐ A ஆக மாற்றவும்.",
+    "answer": 1.7,
+    "unit": "A",
+    "solution": "1700/1000 = 1.7 A"
+  },
+  {
+    "id": "D07-1",
+    "concept": 7,
+    "level": 1,
+    "en": "Convert 2 kΩ to Ω.",
+    "ta": "2 kΩ ஐ Ω ஆக மாற்றவும்.",
+    "answer": 2000,
+    "unit": "Ω",
+    "solution": "2*1000 = 2000 Ω"
+  },
+  {
+    "id": "D07-2",
+    "concept": 7,
+    "level": 2,
+    "en": "Convert 5 kΩ to Ω.",
+    "ta": "5 kΩ ஐ Ω ஆக மாற்றவும்.",
+    "answer": 5000,
+    "unit": "Ω",
+    "solution": "5*1000 = 5000 Ω"
+  },
+  {
+    "id": "D07-3",
+    "concept": 7,
+    "level": 3,
+    "en": "Convert 12 kΩ to Ω.",
+    "ta": "12 kΩ ஐ Ω ஆக மாற்றவும்.",
+    "answer": 12000,
+    "unit": "Ω",
+    "solution": "12*1000 = 12000 Ω"
+  },
+  {
+    "id": "D08-1",
+    "concept": 8,
+    "level": 1,
+    "en": "Each pulse carries 4 C. How much charge passes in 2 identical pulses?",
+    "ta": "ஒரு துடிப்பில் 4 C மின்னூட்டம் செல்கிறது. 2 துடிப்புகளில் மொத்தம் எவ்வளவு?",
+    "answer": 8,
+    "unit": "C",
+    "solution": "4*2 = 8 C"
+  },
+  {
+    "id": "D08-2",
+    "concept": 8,
+    "level": 2,
+    "en": "Each pulse carries 9 C. How much charge passes in 5 identical pulses?",
+    "ta": "ஒரு துடிப்பில் 9 C மின்னூட்டம் செல்கிறது. 5 துடிப்புகளில் மொத்தம் எவ்வளவு?",
+    "answer": 45,
+    "unit": "C",
+    "solution": "9*5 = 45 C"
+  },
+  {
+    "id": "D08-3",
+    "concept": 8,
+    "level": 3,
+    "en": "Each pulse carries 17 C. How much charge passes in 12 identical pulses?",
+    "ta": "ஒரு துடிப்பில் 17 C மின்னூட்டம் செல்கிறது. 12 துடிப்புகளில் மொத்தம் எவ்வளவு?",
+    "answer": 204,
+    "unit": "C",
+    "solution": "17*12 = 204 C"
+  },
+  {
+    "id": "D09-1",
+    "concept": 9,
+    "level": 1,
+    "en": "A wire carries 8 C in 2 s. Find average current.",
+    "ta": "2 வினாடிகளில் 8 C மின்னூட்டம் செல்கிறது. சராசரி மின்னோட்டம் என்ன?",
+    "answer": 4,
+    "unit": "A",
+    "solution": "8/2 = 4 A"
+  },
+  {
+    "id": "D09-2",
+    "concept": 9,
+    "level": 2,
+    "en": "A wire carries 45 C in 5 s. Find average current.",
+    "ta": "5 வினாடிகளில் 45 C மின்னூட்டம் செல்கிறது. சராசரி மின்னோட்டம் என்ன?",
+    "answer": 9,
+    "unit": "A",
+    "solution": "45/5 = 9 A"
+  },
+  {
+    "id": "D09-3",
+    "concept": 9,
+    "level": 3,
+    "en": "A wire carries 204 C in 12 s. Find average current.",
+    "ta": "12 வினாடிகளில் 204 C மின்னூட்டம் செல்கிறது. சராசரி மின்னோட்டம் என்ன?",
+    "answer": 17,
+    "unit": "A",
+    "solution": "204/12 = 17 A"
+  },
+  {
+    "id": "D10-1",
+    "concept": 10,
+    "level": 1,
+    "en": "A source supplies 8 J to 4 C. Find its voltage.",
+    "ta": "4 C மின்னூட்டத்திற்கு 8 J ஆற்றல் கிடைக்கிறது. மின்னழுத்தம் என்ன?",
+    "answer": 2,
+    "unit": "V",
+    "solution": "8/4 = 2 V"
+  },
+  {
+    "id": "D10-2",
+    "concept": 10,
+    "level": 2,
+    "en": "A source supplies 45 J to 9 C. Find its voltage.",
+    "ta": "9 C மின்னூட்டத்திற்கு 45 J ஆற்றல் கிடைக்கிறது. மின்னழுத்தம் என்ன?",
+    "answer": 5,
+    "unit": "V",
+    "solution": "45/9 = 5 V"
+  },
+  {
+    "id": "D10-3",
+    "concept": 10,
+    "level": 3,
+    "en": "A source supplies 204 J to 17 C. Find its voltage.",
+    "ta": "17 C மின்னூட்டத்திற்கு 204 J ஆற்றல் கிடைக்கிறது. மின்னழுத்தம் என்ன?",
+    "answer": 12,
+    "unit": "V",
+    "solution": "204/17 = 12 V"
+  },
+  {
+    "id": "D11-1",
+    "concept": 11,
+    "level": 1,
+    "en": "A resistor carries 4 A with 8 V across it. Find R.",
+    "ta": "மின்தடையில் 8 V மின்னழுத்தமும் 4 A மின்னோட்டமும் உள்ளன. R என்ன?",
+    "answer": 2,
+    "unit": "Ω",
+    "solution": "8/4 = 2 Ω"
+  },
+  {
+    "id": "D11-2",
+    "concept": 11,
+    "level": 2,
+    "en": "A resistor carries 9 A with 45 V across it. Find R.",
+    "ta": "மின்தடையில் 45 V மின்னழுத்தமும் 9 A மின்னோட்டமும் உள்ளன. R என்ன?",
+    "answer": 5,
+    "unit": "Ω",
+    "solution": "45/9 = 5 Ω"
+  },
+  {
+    "id": "D11-3",
+    "concept": 11,
+    "level": 3,
+    "en": "A resistor carries 17 A with 204 V across it. Find R.",
+    "ta": "மின்தடையில் 204 V மின்னழுத்தமும் 17 A மின்னோட்டமும் உள்ளன. R என்ன?",
+    "answer": 12,
+    "unit": "Ω",
+    "solution": "204/17 = 12 Ω"
+  },
+  {
+    "id": "D12-1",
+    "concept": 12,
+    "level": 1,
+    "en": "Find the drop across 2 Ω carrying 4 A.",
+    "ta": "2 Ω மின்தடையில் 4 A பாய்கிறது. மின்னழுத்த வீழ்ச்சி என்ன?",
+    "answer": 8,
+    "unit": "V",
+    "solution": "4*2 = 8 V"
+  },
+  {
+    "id": "D12-2",
+    "concept": 12,
+    "level": 2,
+    "en": "Find the drop across 5 Ω carrying 9 A.",
+    "ta": "5 Ω மின்தடையில் 9 A பாய்கிறது. மின்னழுத்த வீழ்ச்சி என்ன?",
+    "answer": 45,
+    "unit": "V",
+    "solution": "9*5 = 45 V"
+  },
+  {
+    "id": "D12-3",
+    "concept": 12,
+    "level": 3,
+    "en": "Find the drop across 12 Ω carrying 17 A.",
+    "ta": "12 Ω மின்தடையில் 17 A பாய்கிறது. மின்னழுத்த வீழ்ச்சி என்ன?",
+    "answer": 204,
+    "unit": "V",
+    "solution": "17*12 = 204 V"
+  },
+  {
+    "id": "D13-1",
+    "concept": 13,
+    "level": 1,
+    "en": "An ideal 8 V source drives one 2 Ω resistor. Find current.",
+    "ta": "8 V மின்மூலத்துடன் ஒரே ஒரு 2 Ω மின்தடை இணைக்கப்பட்டுள்ளது. மின்னோட்டம் என்ன?",
+    "answer": 4,
+    "unit": "A",
+    "solution": "8/2 = 4 A"
+  },
+  {
+    "id": "D13-2",
+    "concept": 13,
+    "level": 2,
+    "en": "An ideal 45 V source drives one 5 Ω resistor. Find current.",
+    "ta": "45 V மின்மூலத்துடன் ஒரே ஒரு 5 Ω மின்தடை இணைக்கப்பட்டுள்ளது. மின்னோட்டம் என்ன?",
+    "answer": 9,
+    "unit": "A",
+    "solution": "45/5 = 9 A"
+  },
+  {
+    "id": "D13-3",
+    "concept": 13,
+    "level": 3,
+    "en": "An ideal 204 V source drives one 12 Ω resistor. Find current.",
+    "ta": "204 V மின்மூலத்துடன் ஒரே ஒரு 12 Ω மின்தடை இணைக்கப்பட்டுள்ளது. மின்னோட்டம் என்ன?",
+    "answer": 17,
+    "unit": "A",
+    "solution": "204/12 = 17 A"
+  },
+  {
+    "id": "D14-1",
+    "concept": 14,
+    "level": 1,
+    "en": "Find the voltage across 2 Ω at 400 mA.",
+    "ta": "2 Ω மின்தடையில் 400 mA பாய்கிறது. மின்னழுத்தம் என்ன?",
+    "answer": 0.8,
+    "unit": "V",
+    "solution": "(400/1000)*2 = 0.8 V"
+  },
+  {
+    "id": "D14-2",
+    "concept": 14,
+    "level": 2,
+    "en": "Find the voltage across 5 Ω at 900 mA.",
+    "ta": "5 Ω மின்தடையில் 900 mA பாய்கிறது. மின்னழுத்தம் என்ன?",
+    "answer": 4.5,
+    "unit": "V",
+    "solution": "(900/1000)*5 = 4.5 V"
+  },
+  {
+    "id": "D14-3",
+    "concept": 14,
+    "level": 3,
+    "en": "Find the voltage across 12 Ω at 1700 mA.",
+    "ta": "12 Ω மின்தடையில் 1700 mA பாய்கிறது. மின்னழுத்தம் என்ன?",
+    "answer": 20.4,
+    "unit": "V",
+    "solution": "(1700/1000)*12 = 20.4 V"
+  },
+  {
+    "id": "D15-1",
+    "concept": 15,
+    "level": 1,
+    "en": "Find current in mA at 8 V across 2 kΩ.",
+    "ta": "2 kΩ மின்தடையில் 8 V உள்ளது. மின்னோட்டத்தை mA இல் காணவும்.",
+    "answer": 4,
+    "unit": "mA",
+    "solution": "8/2 = 4 mA"
+  },
+  {
+    "id": "D15-2",
+    "concept": 15,
+    "level": 2,
+    "en": "Find current in mA at 45 V across 5 kΩ.",
+    "ta": "5 kΩ மின்தடையில் 45 V உள்ளது. மின்னோட்டத்தை mA இல் காணவும்.",
+    "answer": 9,
+    "unit": "mA",
+    "solution": "45/5 = 9 mA"
+  },
+  {
+    "id": "D15-3",
+    "concept": 15,
+    "level": 3,
+    "en": "Find current in mA at 204 V across 12 kΩ.",
+    "ta": "12 kΩ மின்தடையில் 204 V உள்ளது. மின்னோட்டத்தை mA இல் காணவும்.",
+    "answer": 17,
+    "unit": "mA",
+    "solution": "204/12 = 17 mA"
+  },
+  {
+    "id": "D16-1",
+    "concept": 16,
+    "level": 1,
+    "en": "Two resistors of 4 Ω and 2 Ω are in series. Find total resistance.",
+    "ta": "4 Ω மற்றும் 2 Ω தொடர் இணைப்பில் உள்ளன. மொத்த மின்தடை என்ன?",
+    "answer": 6,
+    "unit": "Ω",
+    "solution": "4+2 = 6 Ω"
+  },
+  {
+    "id": "D16-2",
+    "concept": 16,
+    "level": 2,
+    "en": "Two resistors of 9 Ω and 5 Ω are in series. Find total resistance.",
+    "ta": "9 Ω மற்றும் 5 Ω தொடர் இணைப்பில் உள்ளன. மொத்த மின்தடை என்ன?",
+    "answer": 14,
+    "unit": "Ω",
+    "solution": "9+5 = 14 Ω"
+  },
+  {
+    "id": "D16-3",
+    "concept": 16,
+    "level": 3,
+    "en": "Two resistors of 17 Ω and 12 Ω are in series. Find total resistance.",
+    "ta": "17 Ω மற்றும் 12 Ω தொடர் இணைப்பில் உள்ளன. மொத்த மின்தடை என்ன?",
+    "answer": 29,
+    "unit": "Ω",
+    "solution": "17+12 = 29 Ω"
+  },
+  {
+    "id": "D17-1",
+    "concept": 17,
+    "level": 1,
+    "en": "A 18 V supply drives 4 Ω and 2 Ω in series. Find loop current.",
+    "ta": "18 V மின்மூலத்துடன் 4 Ω மற்றும் 2 Ω தொடராக உள்ளன. சுற்றின் மின்னோட்டம் என்ன?",
+    "answer": 3,
+    "unit": "A",
+    "solution": "18/(4+2) = 3 A"
+  },
+  {
+    "id": "D17-2",
+    "concept": 17,
+    "level": 2,
+    "en": "A 84 V supply drives 9 Ω and 5 Ω in series. Find loop current.",
+    "ta": "84 V மின்மூலத்துடன் 9 Ω மற்றும் 5 Ω தொடராக உள்ளன. சுற்றின் மின்னோட்டம் என்ன?",
+    "answer": 6,
+    "unit": "A",
+    "solution": "84/(9+5) = 6 A"
+  },
+  {
+    "id": "D17-3",
+    "concept": 17,
+    "level": 3,
+    "en": "A 377 V supply drives 17 Ω and 12 Ω in series. Find loop current.",
+    "ta": "377 V மின்மூலத்துடன் 17 Ω மற்றும் 12 Ω தொடராக உள்ளன. சுற்றின் மின்னோட்டம் என்ன?",
+    "answer": 13,
+    "unit": "A",
+    "solution": "377/(17+12) = 13 A"
+  },
+  {
+    "id": "D18-1",
+    "concept": 18,
+    "level": 1,
+    "en": "With 18 V across a series pair of 4 Ω and 2 Ω, find the drop across 4 Ω.",
+    "ta": "4 Ω மற்றும் 2 Ω தொடர் இணைப்பில் மொத்தம் 18 V உள்ளது. 4 Ω இல் மின்னழுத்த வீழ்ச்சி என்ன?",
+    "answer": 12,
+    "unit": "V",
+    "solution": "18*4/(4+2) = 12 V"
+  },
+  {
+    "id": "D18-2",
+    "concept": 18,
+    "level": 2,
+    "en": "With 84 V across a series pair of 9 Ω and 5 Ω, find the drop across 9 Ω.",
+    "ta": "9 Ω மற்றும் 5 Ω தொடர் இணைப்பில் மொத்தம் 84 V உள்ளது. 9 Ω இல் மின்னழுத்த வீழ்ச்சி என்ன?",
+    "answer": 54,
+    "unit": "V",
+    "solution": "84*9/(9+5) = 54 V"
+  },
+  {
+    "id": "D18-3",
+    "concept": 18,
+    "level": 3,
+    "en": "With 377 V across a series pair of 17 Ω and 12 Ω, find the drop across 17 Ω.",
+    "ta": "17 Ω மற்றும் 12 Ω தொடர் இணைப்பில் மொத்தம் 377 V உள்ளது. 17 Ω இல் மின்னழுத்த வீழ்ச்சி என்ன?",
+    "answer": 221,
+    "unit": "V",
+    "solution": "377*17/(17+12) = 221 V"
+  },
+  {
+    "id": "D19-1",
+    "concept": 19,
+    "level": 1,
+    "en": "There are 2 branches directly across a 4 V source. Find the voltage across one branch.",
+    "ta": "4 V மின்மூலத்தில் 2 கிளைகள் இணையாக உள்ளன. ஒரு கிளையின் மின்னழுத்தம் என்ன?",
+    "answer": 4,
+    "unit": "V",
+    "solution": "4 = 4 V"
+  },
+  {
+    "id": "D19-2",
+    "concept": 19,
+    "level": 2,
+    "en": "There are 5 branches directly across a 9 V source. Find the voltage across one branch.",
+    "ta": "9 V மின்மூலத்தில் 5 கிளைகள் இணையாக உள்ளன. ஒரு கிளையின் மின்னழுத்தம் என்ன?",
+    "answer": 9,
+    "unit": "V",
+    "solution": "9 = 9 V"
+  },
+  {
+    "id": "D19-3",
+    "concept": 19,
+    "level": 3,
+    "en": "There are 12 branches directly across a 17 V source. Find the voltage across one branch.",
+    "ta": "17 V மின்மூலத்தில் 12 கிளைகள் இணையாக உள்ளன. ஒரு கிளையின் மின்னழுத்தம் என்ன?",
+    "answer": 17,
+    "unit": "V",
+    "solution": "17 = 17 V"
+  },
+  {
+    "id": "D20-1",
+    "concept": 20,
+    "level": 1,
+    "en": "Across 8 V, 4 Ω and 2 Ω are in parallel. Find current through 4 Ω.",
+    "ta": "8 V இல் 4 Ω மற்றும் 2 Ω இணையாக உள்ளன. 4 Ω வழியே மின்னோட்டம் என்ன?",
+    "answer": 2,
+    "unit": "A",
+    "solution": "8/4 = 2 A"
+  },
+  {
+    "id": "D20-2",
+    "concept": 20,
+    "level": 2,
+    "en": "Across 45 V, 9 Ω and 5 Ω are in parallel. Find current through 9 Ω.",
+    "ta": "45 V இல் 9 Ω மற்றும் 5 Ω இணையாக உள்ளன. 9 Ω வழியே மின்னோட்டம் என்ன?",
+    "answer": 5,
+    "unit": "A",
+    "solution": "45/9 = 5 A"
+  },
+  {
+    "id": "D20-3",
+    "concept": 20,
+    "level": 3,
+    "en": "Across 204 V, 17 Ω and 12 Ω are in parallel. Find current through 17 Ω.",
+    "ta": "204 V இல் 17 Ω மற்றும் 12 Ω இணையாக உள்ளன. 17 Ω வழியே மின்னோட்டம் என்ன?",
+    "answer": 12,
+    "unit": "A",
+    "solution": "204/17 = 12 A"
+  },
+  {
+    "id": "D21-1",
+    "concept": 21,
+    "level": 1,
+    "en": "At a junction 6 A enters and 4 A leaves by one of two exits. Find the other outgoing current.",
+    "ta": "ஒரு சந்தியில் 6 A உள்ளே வருகிறது. இரு வெளியேறும் பாதைகளில் ஒன்றில் 4 A செல்கிறது. மற்றதில் எவ்வளவு?",
+    "answer": 2,
+    "unit": "A",
+    "solution": "6-4 = 2 A"
+  },
+  {
+    "id": "D21-2",
+    "concept": 21,
+    "level": 2,
+    "en": "At a junction 14 A enters and 9 A leaves by one of two exits. Find the other outgoing current.",
+    "ta": "ஒரு சந்தியில் 14 A உள்ளே வருகிறது. இரு வெளியேறும் பாதைகளில் ஒன்றில் 9 A செல்கிறது. மற்றதில் எவ்வளவு?",
+    "answer": 5,
+    "unit": "A",
+    "solution": "14-9 = 5 A"
+  },
+  {
+    "id": "D21-3",
+    "concept": 21,
+    "level": 3,
+    "en": "At a junction 29 A enters and 17 A leaves by one of two exits. Find the other outgoing current.",
+    "ta": "ஒரு சந்தியில் 29 A உள்ளே வருகிறது. இரு வெளியேறும் பாதைகளில் ஒன்றில் 17 A செல்கிறது. மற்றதில் எவ்வளவு?",
+    "answer": 12,
+    "unit": "A",
+    "solution": "29-17 = 12 A"
+  },
+  {
+    "id": "D22-1",
+    "concept": 22,
+    "level": 1,
+    "en": "Only two branches draw 4 A and 2 A. Find supply current.",
+    "ta": "இரண்டு கிளைகள் மட்டுமே 4 A மற்றும் 2 A எடுக்கின்றன. மொத்த மின்னோட்டம் என்ன?",
+    "answer": 6,
+    "unit": "A",
+    "solution": "4+2 = 6 A"
+  },
+  {
+    "id": "D22-2",
+    "concept": 22,
+    "level": 2,
+    "en": "Only two branches draw 9 A and 5 A. Find supply current.",
+    "ta": "இரண்டு கிளைகள் மட்டுமே 9 A மற்றும் 5 A எடுக்கின்றன. மொத்த மின்னோட்டம் என்ன?",
+    "answer": 14,
+    "unit": "A",
+    "solution": "9+5 = 14 A"
+  },
+  {
+    "id": "D22-3",
+    "concept": 22,
+    "level": 3,
+    "en": "Only two branches draw 17 A and 12 A. Find supply current.",
+    "ta": "இரண்டு கிளைகள் மட்டுமே 17 A மற்றும் 12 A எடுக்கின்றன. மொத்த மின்னோட்டம் என்ன?",
+    "answer": 29,
+    "unit": "A",
+    "solution": "17+12 = 29 A"
+  },
+  {
+    "id": "D23-1",
+    "concept": 23,
+    "level": 1,
+    "en": "There are 2 equal 8 Ω resistors in parallel. Find equivalent resistance.",
+    "ta": "தலா 8 Ω கொண்ட 2 மின்தடைகள் இணையாக உள்ளன. சமமான மின்தடை என்ன?",
+    "answer": 4,
+    "unit": "Ω",
+    "solution": "8/2 = 4 Ω"
+  },
+  {
+    "id": "D23-2",
+    "concept": 23,
+    "level": 2,
+    "en": "There are 5 equal 45 Ω resistors in parallel. Find equivalent resistance.",
+    "ta": "தலா 45 Ω கொண்ட 5 மின்தடைகள் இணையாக உள்ளன. சமமான மின்தடை என்ன?",
+    "answer": 9,
+    "unit": "Ω",
+    "solution": "45/5 = 9 Ω"
+  },
+  {
+    "id": "D23-3",
+    "concept": 23,
+    "level": 3,
+    "en": "There are 12 equal 204 Ω resistors in parallel. Find equivalent resistance.",
+    "ta": "தலா 204 Ω கொண்ட 12 மின்தடைகள் இணையாக உள்ளன. சமமான மின்தடை என்ன?",
+    "answer": 17,
+    "unit": "Ω",
+    "solution": "204/12 = 17 Ω"
+  },
+  {
+    "id": "D24-1",
+    "concept": 24,
+    "level": 1,
+    "en": "Find equivalent resistance for 12 Ω and 24 Ω in parallel.",
+    "ta": "12 Ω மற்றும் 24 Ω இணையாக உள்ளன. சமமான மின்தடை என்ன?",
+    "answer": 8,
+    "unit": "Ω",
+    "solution": "12*24/(12+24) = 8 Ω"
+  },
+  {
+    "id": "D24-2",
+    "concept": 24,
+    "level": 2,
+    "en": "Find equivalent resistance for 27 Ω and 54 Ω in parallel.",
+    "ta": "27 Ω மற்றும் 54 Ω இணையாக உள்ளன. சமமான மின்தடை என்ன?",
+    "answer": 18,
+    "unit": "Ω",
+    "solution": "27*54/(27+54) = 18 Ω"
+  },
+  {
+    "id": "D24-3",
+    "concept": 24,
+    "level": 3,
+    "en": "Find equivalent resistance for 51 Ω and 102 Ω in parallel.",
+    "ta": "51 Ω மற்றும் 102 Ω இணையாக உள்ளன. சமமான மின்தடை என்ன?",
+    "answer": 34,
+    "unit": "Ω",
+    "solution": "51*102/(51+102) = 34 Ω"
+  },
+  {
+    "id": "D25-1",
+    "concept": 25,
+    "level": 1,
+    "en": "A loop has one 6 V rise and two drops. One is 2 V. Find the other drop.",
+    "ta": "ஒரு சுற்றில் 6 V உயர்வும் இரு மின்னழுத்த வீழ்ச்சிகளும் உள்ளன. ஒன்று 2 V எனில் மற்றது என்ன?",
+    "answer": 4,
+    "unit": "V",
+    "solution": "6-2 = 4 V"
+  },
+  {
+    "id": "D25-2",
+    "concept": 25,
+    "level": 2,
+    "en": "A loop has one 14 V rise and two drops. One is 5 V. Find the other drop.",
+    "ta": "ஒரு சுற்றில் 14 V உயர்வும் இரு மின்னழுத்த வீழ்ச்சிகளும் உள்ளன. ஒன்று 5 V எனில் மற்றது என்ன?",
+    "answer": 9,
+    "unit": "V",
+    "solution": "14-5 = 9 V"
+  },
+  {
+    "id": "D25-3",
+    "concept": 25,
+    "level": 3,
+    "en": "A loop has one 29 V rise and two drops. One is 12 V. Find the other drop.",
+    "ta": "ஒரு சுற்றில் 29 V உயர்வும் இரு மின்னழுத்த வீழ்ச்சிகளும் உள்ளன. ஒன்று 12 V எனில் மற்றது என்ன?",
+    "answer": 17,
+    "unit": "V",
+    "solution": "29-12 = 17 V"
+  },
+  {
+    "id": "D26-1",
+    "concept": 26,
+    "level": 1,
+    "en": "Two sources of 10 V and 2 V oppose each other in one loop with 4 Ω. Find current magnitude.",
+    "ta": "ஒரே சுற்றில் 10 V மற்றும் 2 V மின்மூலங்கள் எதிரெதிராக உள்ளன. மொத்த மின்தடை 4 Ω. மின்னோட்டத்தின் அளவு என்ன?",
+    "answer": 2,
+    "unit": "A",
+    "solution": "(10-2)/4 = 2 A"
+  },
+  {
+    "id": "D26-2",
+    "concept": 26,
+    "level": 2,
+    "en": "Two sources of 50 V and 5 V oppose each other in one loop with 9 Ω. Find current magnitude.",
+    "ta": "ஒரே சுற்றில் 50 V மற்றும் 5 V மின்மூலங்கள் எதிரெதிராக உள்ளன. மொத்த மின்தடை 9 Ω. மின்னோட்டத்தின் அளவு என்ன?",
+    "answer": 5,
+    "unit": "A",
+    "solution": "(50-5)/9 = 5 A"
+  },
+  {
+    "id": "D26-3",
+    "concept": 26,
+    "level": 3,
+    "en": "Two sources of 216 V and 12 V oppose each other in one loop with 17 Ω. Find current magnitude.",
+    "ta": "ஒரே சுற்றில் 216 V மற்றும் 12 V மின்மூலங்கள் எதிரெதிராக உள்ளன. மொத்த மின்தடை 17 Ω. மின்னோட்டத்தின் அளவு என்ன?",
+    "answer": 12,
+    "unit": "A",
+    "solution": "(216-12)/17 = 12 A"
+  },
+  {
+    "id": "D27-1",
+    "concept": 27,
+    "level": 1,
+    "en": "A 20 V source feeds 2 Ω in series with a parallel pair of 12 Ω and 24 Ω. Find supply current.",
+    "ta": "12 Ω மற்றும் 24 Ω இணையாக உள்ளன. இத்தொகுதியுடன் 2 Ω தொடராக உள்ளது. 20 V மின்மூலத்தின் மின்னோட்டம் என்ன?",
+    "answer": 2,
+    "unit": "A",
+    "solution": "20/(2+12*24/(12+24)) = 2 A"
+  },
+  {
+    "id": "D27-2",
+    "concept": 27,
+    "level": 2,
+    "en": "A 115 V source feeds 5 Ω in series with a parallel pair of 27 Ω and 54 Ω. Find supply current.",
+    "ta": "27 Ω மற்றும் 54 Ω இணையாக உள்ளன. இத்தொகுதியுடன் 5 Ω தொடராக உள்ளது. 115 V மின்மூலத்தின் மின்னோட்டம் என்ன?",
+    "answer": 5,
+    "unit": "A",
+    "solution": "115/(5+27*54/(27+54)) = 5 A"
+  },
+  {
+    "id": "D27-3",
+    "concept": 27,
+    "level": 3,
+    "en": "A 552 V source feeds 12 Ω in series with a parallel pair of 51 Ω and 102 Ω. Find supply current.",
+    "ta": "51 Ω மற்றும் 102 Ω இணையாக உள்ளன. இத்தொகுதியுடன் 12 Ω தொடராக உள்ளது. 552 V மின்மூலத்தின் மின்னோட்டம் என்ன?",
+    "answer": 12,
+    "unit": "A",
+    "solution": "552/(12+51*102/(51+102)) = 12 A"
+  },
+  {
+    "id": "D28-1",
+    "concept": 28,
+    "level": 1,
+    "en": "A load draws 4 A at 2 V. Find power.",
+    "ta": "2 V இல் ஒரு சாதனம் 4 A எடுக்கிறது. திறன் என்ன?",
+    "answer": 8,
+    "unit": "W",
+    "solution": "4*2 = 8 W"
+  },
+  {
+    "id": "D28-2",
+    "concept": 28,
+    "level": 2,
+    "en": "A load draws 9 A at 5 V. Find power.",
+    "ta": "5 V இல் ஒரு சாதனம் 9 A எடுக்கிறது. திறன் என்ன?",
+    "answer": 45,
+    "unit": "W",
+    "solution": "9*5 = 45 W"
+  },
+  {
+    "id": "D28-3",
+    "concept": 28,
+    "level": 3,
+    "en": "A load draws 17 A at 12 V. Find power.",
+    "ta": "12 V இல் ஒரு சாதனம் 17 A எடுக்கிறது. திறன் என்ன?",
+    "answer": 204,
+    "unit": "W",
+    "solution": "17*12 = 204 W"
+  },
+  {
+    "id": "D29-1",
+    "concept": 29,
+    "level": 1,
+    "en": "A 2 Ω resistor carries 4 A. Find power dissipated.",
+    "ta": "2 Ω மின்தடையில் 4 A பாய்கிறது. வெப்பமாக வெளிப்படும் திறன் என்ன?",
+    "answer": 32,
+    "unit": "W",
+    "solution": "4*4*2 = 32 W"
+  },
+  {
+    "id": "D29-2",
+    "concept": 29,
+    "level": 2,
+    "en": "A 5 Ω resistor carries 9 A. Find power dissipated.",
+    "ta": "5 Ω மின்தடையில் 9 A பாய்கிறது. வெப்பமாக வெளிப்படும் திறன் என்ன?",
+    "answer": 405,
+    "unit": "W",
+    "solution": "9*9*5 = 405 W"
+  },
+  {
+    "id": "D29-3",
+    "concept": 29,
+    "level": 3,
+    "en": "A 12 Ω resistor carries 17 A. Find power dissipated.",
+    "ta": "12 Ω மின்தடையில் 17 A பாய்கிறது. வெப்பமாக வெளிப்படும் திறன் என்ன?",
+    "answer": 3468,
+    "unit": "W",
+    "solution": "17*17*12 = 3468 W"
+  },
+  {
+    "id": "D30-1",
+    "concept": 30,
+    "level": 1,
+    "en": "A constant 4 W load runs for 2 seconds. Find energy used.",
+    "ta": "4 W திறனுள்ள சாதனம் 2 வினாடிகள் இயங்குகிறது. செலவான ஆற்றல் என்ன?",
+    "answer": 8,
+    "unit": "J",
+    "solution": "4*2 = 8 J"
+  },
+  {
+    "id": "D30-2",
+    "concept": 30,
+    "level": 2,
+    "en": "A constant 9 W load runs for 5 seconds. Find energy used.",
+    "ta": "9 W திறனுள்ள சாதனம் 5 வினாடிகள் இயங்குகிறது. செலவான ஆற்றல் என்ன?",
+    "answer": 45,
+    "unit": "J",
+    "solution": "9*5 = 45 J"
+  },
+  {
+    "id": "D30-3",
+    "concept": 30,
+    "level": 3,
+    "en": "A constant 17 W load runs for 12 seconds. Find energy used.",
+    "ta": "17 W திறனுள்ள சாதனம் 12 வினாடிகள் இயங்குகிறது. செலவான ஆற்றல் என்ன?",
+    "answer": 204,
+    "unit": "J",
+    "solution": "17*12 = 204 J"
+  }
+]

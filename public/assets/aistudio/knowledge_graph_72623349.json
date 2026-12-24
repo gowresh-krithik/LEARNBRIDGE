@@ -1,0 +1,240 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "title": "Addition",
+      "requires": []
+    },
+    {
+      "id": 2,
+      "title": "Subtraction",
+      "requires": [
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Multiplication",
+      "requires": [
+        1
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Division",
+      "requires": [
+        3
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Solving a product equation",
+      "requires": [
+        4
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Milliamps to amps",
+      "requires": [
+        4
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Kiloohms to ohms",
+      "requires": [
+        3
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Charge transfer",
+      "requires": [
+        3
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Average current",
+      "requires": [
+        8,
+        4
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Potential difference",
+      "requires": [
+        8,
+        4
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Resistance",
+      "requires": [
+        9,
+        10,
+        4
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Ohm’s law · voltage",
+      "requires": [
+        11,
+        3
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Ohm’s law · current",
+      "requires": [
+        12,
+        5
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Small currents",
+      "requires": [
+        6,
+        12
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Large resistances",
+      "requires": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Series resistance",
+      "requires": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Series current",
+      "requires": [
+        16,
+        13
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Voltage divider",
+      "requires": [
+        17,
+        12
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Parallel voltage",
+      "requires": [
+        10
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Branch current",
+      "requires": [
+        19,
+        13
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Kirchhoff’s current law",
+      "requires": [
+        9,
+        2
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Parallel supply current",
+      "requires": [
+        20,
+        21,
+        1
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Equal parallel resistors",
+      "requires": [
+        19,
+        4,
+        11
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Unequal parallel resistors",
+      "requires": [
+        22,
+        11,
+        3
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Kirchhoff’s voltage law",
+      "requires": [
+        10,
+        2
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Opposing sources",
+      "requires": [
+        25,
+        13
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Mixed circuits",
+      "requires": [
+        24,
+        16,
+        13
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Electrical power",
+      "requires": [
+        9,
+        10,
+        3
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Resistor heating",
+      "requires": [
+        28,
+        12
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Electrical energy",
+      "requires": [
+        28,
+        3
+      ]
+    }
+  ],
+  "meaning": "requires lists suggested earlier skills for this course. IDs are integers."
+}

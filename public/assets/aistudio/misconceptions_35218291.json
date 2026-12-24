@@ -1,0 +1,182 @@
+[
+  {
+    "concept": 1,
+    "possible_error": "Subtracts instead of adding",
+    "check": "Combine both amounts. Do not take their difference.",
+    "tamil": "இரண்டு எண்களையும் கூட்டவும். கழிக்க வேண்டாம்."
+  },
+  {
+    "concept": 2,
+    "possible_error": "Adds the known part",
+    "check": "Start with the total and remove the known part. Do not add it again.",
+    "tamil": "மொத்தத்திலிருந்து தெரிந்த பகுதியைக் கழிக்கவும். மீண்டும் கூட்ட வேண்டாம்."
+  },
+  {
+    "concept": 3,
+    "possible_error": "Adds factors",
+    "check": "Add a to itself b times. Adding a and b once gives a different operation.",
+    "tamil": "a என்ற எண்ணை b முறை கூட்டவும். a மற்றும் b ஆகியவற்றை ஒரு முறை கூட்டுவது பெருக்கல் ஆகாது."
+  },
+  {
+    "concept": 4,
+    "possible_error": "Reverses dividend and divisor",
+    "check": "Count equal groups. Multiply the answer by the divisor to check the order.",
+    "tamil": "சமமான குழுக்களின் எண்ணிக்கையைக் காணவும். விடையை வகுக்கும் எண்ணால் பெருக்கிச் சரிபார்க்கவும்."
+  },
+  {
+    "concept": 5,
+    "possible_error": "Subtracts the coefficient",
+    "check": "Divide both sides by the coefficient of x. Subtraction cannot undo multiplication.",
+    "tamil": "x இன் குணகத்தால் இரு பக்கங்களையும் வகுக்கவும். கழித்தால் பெருக்கல் நீங்காது."
+  },
+  {
+    "concept": 6,
+    "possible_error": "Multiplies by 1000",
+    "check": "A milliamp is one thousandth of an amp. Divide by 1000 when converting to amps.",
+    "tamil": "ஒரு மில்லி ஆம்பியர் என்பது ஒரு ஆம்பியரில் ஆயிரத்தில் ஒரு பங்கு. 1000 ஆல் வகுக்கவும்."
+  },
+  {
+    "concept": 7,
+    "possible_error": "Divides by 1000",
+    "check": "Each kiloohm contains 1000 ohms. Multiply by 1000 instead of dividing.",
+    "tamil": "ஒரு கிலோ ஓம் என்பது 1000 ஓம். 1000 ஆல் பெருக்கவும்."
+  },
+  {
+    "concept": 8,
+    "possible_error": "Reports charge for one pulse",
+    "check": "Multiply charge per pulse by the pulse count. Charge is measured in coulombs, current in amps.",
+    "tamil": "ஒரு துடிப்பின் மின்னூட்டத்தைத் துடிப்புகளின் எண்ணிக்கையால் பெருக்கவும். மின்னூட்டத்தின் அலகு கூலூம்."
+  },
+  {
+    "concept": 9,
+    "possible_error": "Divides time by charge",
+    "check": "Current is charge per second. Divide charge by elapsed time, never the reverse.",
+    "tamil": "மின்னோட்டம் என்பது ஒரு வினாடியில் செல்லும் மின்னூட்டம். மின்னூட்டத்தைக் காலத்தால் வகுக்கவும்."
+  },
+  {
+    "concept": 10,
+    "possible_error": "Uses energy per second",
+    "check": "Voltage measures energy per coulomb. Divide energy by charge, not time.",
+    "tamil": "ஒரு கூலூமுக்கான ஆற்றலே மின்னழுத்தம். ஆற்றலை மின்னூட்டத்தால் வகுக்கவும்."
+  },
+  {
+    "concept": 11,
+    "possible_error": "Calculates conductance",
+    "check": "Divide the voltage across the component by its current. The reverse ratio is conductance.",
+    "tamil": "மின்னழுத்தத்தை மின்னோட்டத்தால் வகுக்கவும். தலைகீழ் விகிதம் மின்கடத்துதிறன்."
+  },
+  {
+    "concept": 12,
+    "possible_error": "Divides instead of multiplying",
+    "check": "For an ohmic resistor use V = IR. Multiply current by resistance to find the drop.",
+    "tamil": "ஓம் விதிப்படி V = IR. மின்னோட்டத்தையும் மின்தடையையும் பெருக்கவும்."
+  },
+  {
+    "concept": 13,
+    "possible_error": "Multiplies voltage by resistance",
+    "check": "Rearrange V = IR to I = V/R. At fixed voltage a larger resistance reduces current.",
+    "tamil": "V = IR இலிருந்து I = V/R கிடைக்கும். மின்னழுத்தம் மாறாவிட்டால் மின்தடை அதிகரிக்கும்போது மின்னோட்டம் குறையும்."
+  },
+  {
+    "concept": 14,
+    "possible_error": "Treats mA as A",
+    "check": "Convert milliamps to amps first. Using the raw number makes the voltage 1000 times too large.",
+    "tamil": "முதலில் மில்லி ஆம்பியரை ஆம்பியராக மாற்றவும். பின்னர் மின்தடையால் பெருக்கவும்."
+  },
+  {
+    "concept": 15,
+    "possible_error": "Reports A instead of mA",
+    "check": "Volts divided by kiloohms gives milliamps directly. Do not label this result as amps.",
+    "tamil": "வோல்ட்டைக் கிலோ ஓமால் வகுத்தால் நேரடியாக மில்லி ஆம்பியர் கிடைக்கும். அலகைக் கவனிக்கவும்."
+  },
+  {
+    "concept": 16,
+    "possible_error": "Uses a parallel formula",
+    "check": "One path carries the same current through both resistors. Add their resistances. The result exceeds either value.",
+    "tamil": "ஒரே பாதையில் இரண்டிலும் ஒரே மின்னோட்டம் பாயும். இரு மின்தடைகளையும் கூட்டவும். மொத்தம் ஒவ்வொன்றையும் விட அதிகம்."
+  },
+  {
+    "concept": 17,
+    "possible_error": "Uses only one resistor",
+    "check": "Add all series resistances before dividing the supply voltage. Using just one resistor overestimates current.",
+    "tamil": "தொடர் மின்தடைகளைக் கூட்டி மொத்தத்தால் மின்னழுத்தத்தை வகுக்கவும். ஒன்றை மட்டும் பயன்படுத்தினால் விடை அதிகமாகும்."
+  },
+  {
+    "concept": 18,
+    "possible_error": "Assumes equal drops",
+    "check": "Multiply the common current by the chosen resistor. Only equal resistors split the voltage equally.",
+    "tamil": "பொது மின்னோட்டத்தைத் தேர்ந்த மின்தடையால் பெருக்கவும். சம மின்தடைகளில் மட்டுமே மின்னழுத்தம் சமமாகப் பிரியும்."
+  },
+  {
+    "concept": 19,
+    "possible_error": "Divides voltage by branch count",
+    "check": "Each branch shares both endpoints of the source. Never divide voltage by the branch count.",
+    "tamil": "எல்லாக் கிளைகளும் அதே இரு முனைகளுடன் இணைந்துள்ளன. மின்னழுத்தத்தைக் கிளைகளின் எண்ணிக்கையால் வகுக்க வேண்டாம்."
+  },
+  {
+    "concept": 20,
+    "possible_error": "Uses total resistance",
+    "check": "Use the full branch voltage and that branch’s resistance. Total resistance would give total current.",
+    "tamil": "முழு மின்னழுத்தத்தையும் அந்தக் கிளையின் மின்தடையையும் பயன்படுத்தவும். மொத்த மின்தடையைப் பயன்படுத்தினால் மொத்த மின்னோட்டம் கிடைக்கும்."
+  },
+  {
+    "concept": 21,
+    "possible_error": "Adds the known exit current",
+    "check": "In steady state incoming and outgoing currents balance. Subtract the known exit from the total input.",
+    "tamil": "நிலையான நிலையில் உள்ளே வரும் மொத்த மின்னோட்டமும் வெளியேறும் மொத்தமும் சமம். தெரிந்த வெளியேற்றத்தைக் கழிக்கவும்."
+  },
+  {
+    "concept": 22,
+    "possible_error": "Averages the branch currents",
+    "check": "At the split the supply feeds both branches. Add outgoing currents, never average them.",
+    "tamil": "மின்மூலம் இரு கிளைகளுக்கும் மின்னோட்டம் தருகிறது. கிளை மின்னோட்டங்களைக் கூட்டவும். சராசரி எடுக்க வேண்டாம்."
+  },
+  {
+    "concept": 23,
+    "possible_error": "Multiplies by path count",
+    "check": "For identical parallel paths divide one resistance by the number of paths. More paths lower resistance.",
+    "tamil": "சமமான இணைக் கிளைகளில் ஒரு மின்தடையைக் கிளைகளின் எண்ணிக்கையால் வகுக்கவும். அதிகப் பாதைகள் மின்தடையைக் குறைக்கும்."
+  },
+  {
+    "concept": 24,
+    "possible_error": "Adds the resistances",
+    "check": "For two parallel resistors divide their product by their sum. Check that the result is below the smaller resistance.",
+    "tamil": "இரு மின்தடைகளின் பெருக்கற்பலனை அவற்றின் கூட்டுத்தொகையால் வகுக்கவும். விடை சிறிய மின்தடையை விடக் குறைவாக இருக்க வேண்டும்."
+  },
+  {
+    "concept": 25,
+    "possible_error": "Adds the known drop",
+    "check": "Signed voltage changes around a closed loop sum to zero. Subtract the known drop from the rise.",
+    "tamil": "மூடிய சுற்றில் குறியுடன் கூடிய மின்னழுத்த மாற்றங்களின் கூட்டுத்தொகை பூஜ்ஜியம். உயர்விலிருந்து தெரிந்த வீழ்ச்சியைக் கழிக்கவும்."
+  },
+  {
+    "concept": 26,
+    "possible_error": "Adds opposing sources",
+    "check": "Opposing sources subtract. Divide the magnitude of the net voltage by total resistance.",
+    "tamil": "எதிரெதிரான மின்மூலங்களின் மின்னழுத்தங்களைக் கழிக்கவும். வேறுபாட்டின் அளவை மொத்த மின்தடையால் வகுக்கவும்."
+  },
+  {
+    "concept": 27,
+    "possible_error": "Treats all three as series",
+    "check": "Reduce the parallel pair first. Add the series resistor and divide the source voltage by this total.",
+    "tamil": "முதலில் இணைத் தொகுதியின் சமமான மின்தடையைக் காணவும். தொடர் மின்தடையைக் கூட்டி மொத்தத்தால் மின்னழுத்தத்தை வகுக்கவும்."
+  },
+  {
+    "concept": 28,
+    "possible_error": "Divides voltage by current",
+    "check": "Power is the rate of energy transfer. Multiply volts by amps. Watts measure power, joules measure energy.",
+    "tamil": "திறன் என்பது ஆற்றல் பரிமாற்ற வீதம். வோல்ட்டையும் ஆம்பியரையும் பெருக்கவும். திறனின் அலகு வாட்."
+  },
+  {
+    "concept": 29,
+    "possible_error": "Omits the second current factor",
+    "check": "Substitute V = IR into P = VI to get P = I²R. Using IR alone gives voltage.",
+    "tamil": "P = VI இல் V = IR எனப் பதிலிட்டால் P = I²R. IR மட்டும் மின்னழுத்தத்தைக் கொடுக்கும்."
+  },
+  {
+    "concept": 30,
+    "possible_error": "Divides by duration",
+    "check": "Multiply constant power by duration in seconds for joules. Convert minutes before using this rule.",
+    "tamil": "நிலையான திறனை வினாடிகளில் உள்ள காலத்தால் பெருக்கினால் ஜூல் கிடைக்கும். நிமிடங்களை முதலில் வினாடிகளாக மாற்றவும்."
+  }
+]
